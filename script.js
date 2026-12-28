@@ -23,7 +23,7 @@ const MOTORCYCLES = [
     "brand": "Bajaj",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://cdn.bajajauto.com/ar-lb/-/media/globalbajajauto/common-media/360/bikes/boxer/150-bm/ebony-black/01.png",
     "priceNum": 55000,
     "price": "55,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -37,7 +37,9 @@ const MOTORCYCLES = [
       "weight": "123 كجم",
       "tank": "11 لتر",
       "topSpeed": "110 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "bajaj-boxer-x150",
@@ -45,7 +47,7 @@ const MOTORCYCLES = [
     "brand": "Bajaj",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://cdn.bajajauto.com/ar-eg/-/media/globalbajajauto/common-media/360/latam/boxer-150-hd/red/00.webp",
     "priceNum": 62000,
     "price": "62,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -59,7 +61,9 @@ const MOTORCYCLES = [
       "weight": "125 كجم",
       "tank": "11 لتر",
       "topSpeed": "110 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "tvs-hlx-150",
@@ -67,7 +71,7 @@ const MOTORCYCLES = [
     "brand": "TVS",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://www.tvsmotor.com/ke/-/media/Feature/IB/Webp-Images/NewUI/Product/Non-premium/HLX-150-5-G-refresh-Kenya/Colours/Red_800x600.webp",
     "priceNum": 52300,
     "price": "52,300 ج.م",
     "priceNote": "سعر استرشادي",
@@ -81,7 +85,9 @@ const MOTORCYCLES = [
       "weight": "122 كجم",
       "tank": "12 لتر",
       "topSpeed": "105 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "tvs-hlx-150f",
@@ -89,7 +95,7 @@ const MOTORCYCLES = [
     "brand": "TVS",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://tvs-sa.co.za/wp-content/uploads/2026/07/Blue-copy.png",
     "priceNum": 55750,
     "price": "55,750 ج.م",
     "priceNote": "سعر استرشادي",
@@ -103,7 +109,9 @@ const MOTORCYCLES = [
       "weight": "124 كجم",
       "tank": "12 لتر",
       "topSpeed": "108 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "tvs-xl-100",
@@ -111,7 +119,7 @@ const MOTORCYCLES = [
     "brand": "TVS",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://www.tvsmotor.com/ke/-/media/Feature/IB/Webp-Images/NewUI/Product/Non-premium/HLX-150-5-G-refresh-Kenya/Colours/Red_800x600.webp",
     "priceNum": 38750,
     "price": "38,750 ج.م",
     "priceNote": "سعر استرشادي",
@@ -125,7 +133,9 @@ const MOTORCYCLES = [
       "weight": "89 كجم",
       "tank": "4 لتر",
       "topSpeed": "70 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "dayun-4-150",
@@ -133,7 +143,7 @@ const MOTORCYCLES = [
     "brand": "Dayun",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/4c4a8c66-5df2-4d8b-bffb-0ddca1b8d9fc/large.jpg",
     "priceNum": 43500,
     "price": "43,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -147,7 +157,9 @@ const MOTORCYCLES = [
       "weight": "118 كجم",
       "tank": "12 لتر",
       "topSpeed": "105 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "dayun-4-200",
@@ -155,7 +167,7 @@ const MOTORCYCLES = [
     "brand": "Dayun",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/22cb3e16-3d07-477c-9fe5-d5f63c2bb545/medium.jpg",
     "priceNum": 47000,
     "price": "47,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -169,7 +181,9 @@ const MOTORCYCLES = [
       "weight": "126 كجم",
       "tank": "13 لتر",
       "topSpeed": "115 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "dayun-2-150",
@@ -177,7 +191,7 @@ const MOTORCYCLES = [
     "brand": "Dayun",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/4c4a8c66-5df2-4d8b-bffb-0ddca1b8d9fc/large.jpg",
     "priceNum": 41000,
     "price": "41,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -191,7 +205,9 @@ const MOTORCYCLES = [
       "weight": "115 كجم",
       "tank": "11 لتر",
       "topSpeed": "100 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "dayun-6-150",
@@ -199,7 +215,7 @@ const MOTORCYCLES = [
     "brand": "Dayun",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/22cb3e16-3d07-477c-9fe5-d5f63c2bb545/medium.jpg",
     "priceNum": 46000,
     "price": "46,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -213,7 +229,9 @@ const MOTORCYCLES = [
       "weight": "120 كجم",
       "tank": "13 لتر",
       "topSpeed": "105 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "dayun-26-max",
@@ -221,7 +239,7 @@ const MOTORCYCLES = [
     "brand": "Dayun",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 65000,
     "price": "65,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -235,7 +253,9 @@ const MOTORCYCLES = [
       "weight": "136 كجم",
       "tank": "14 لتر",
       "topSpeed": "120 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": false
   },
   {
     "id": "dayun-adv-200",
@@ -243,7 +263,7 @@ const MOTORCYCLES = [
     "brand": "Dayun",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 65000,
     "price": "65,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -257,7 +277,9 @@ const MOTORCYCLES = [
       "weight": "140 كجم",
       "tank": "15 لتر",
       "topSpeed": "120 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": false
   },
   {
     "id": "dayun-40",
@@ -265,7 +287,7 @@ const MOTORCYCLES = [
     "brand": "Dayun",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/4c4a8c66-5df2-4d8b-bffb-0ddca1b8d9fc/large.jpg",
     "priceNum": 58000,
     "price": "58,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -279,7 +301,9 @@ const MOTORCYCLES = [
       "weight": "132 كجم",
       "tank": "14 لتر",
       "topSpeed": "118 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "dayun-dmax-200",
@@ -287,7 +311,7 @@ const MOTORCYCLES = [
     "brand": "Dayun",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 56000,
     "price": "56,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -301,7 +325,9 @@ const MOTORCYCLES = [
       "weight": "130 كجم",
       "tank": "13 لتر",
       "topSpeed": "115 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": false
   },
   {
     "id": "haojiang-3-150",
@@ -309,7 +335,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/eae8cc73-9ead-405e-ad5a-98f904204558/large.jpg",
     "priceNum": 45000,
     "price": "45,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -323,7 +349,9 @@ const MOTORCYCLES = [
       "weight": "119 كجم",
       "tank": "12 لتر",
       "topSpeed": "105 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "haojiang-3a-150",
@@ -331,7 +359,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://image.made-in-china.com/2f0j00pGDesJYhHBzr/Hj150-4-Jumbo-Motorcycle-for-Egypt-Similar-Design-to-Haojue-Haojiang-Double-Muffler.jpg",
     "priceNum": 46500,
     "price": "46,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -345,7 +373,9 @@ const MOTORCYCLES = [
       "weight": "120 كجم",
       "tank": "12 لتر",
       "topSpeed": "108 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "haojiang-4-150",
@@ -353,7 +383,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/eae8cc73-9ead-405e-ad5a-98f904204558/large.jpg",
     "priceNum": 44000,
     "price": "44,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -367,7 +397,9 @@ const MOTORCYCLES = [
       "weight": "122 كجم",
       "tank": "12.5 لتر",
       "topSpeed": "108 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "haojiang-4-200",
@@ -375,7 +407,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://image.made-in-china.com/2f0j00pGDesJYhHBzr/Hj150-4-Jumbo-Motorcycle-for-Egypt-Similar-Design-to-Haojue-Haojiang-Double-Muffler.jpg",
     "priceNum": 48000,
     "price": "48,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -389,7 +421,9 @@ const MOTORCYCLES = [
       "weight": "127 كجم",
       "tank": "12.5 لتر",
       "topSpeed": "115 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "haojiang-f250",
@@ -397,7 +431,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 64000,
     "price": "64,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -411,7 +445,9 @@ const MOTORCYCLES = [
       "weight": "145 كجم",
       "tank": "14 لتر",
       "topSpeed": "135 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": false
   },
   {
     "id": "haojiang-f250-pro",
@@ -419,7 +455,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 68500,
     "price": "68,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -433,7 +469,9 @@ const MOTORCYCLES = [
       "weight": "148 كجم",
       "tank": "14 لتر",
       "topSpeed": "135 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": false
   },
   {
     "id": "haojiang-l250",
@@ -441,7 +479,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 72000,
     "price": "72,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -455,7 +493,9 @@ const MOTORCYCLES = [
       "weight": "146 كجم",
       "tank": "15 لتر",
       "topSpeed": "130 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": false
   },
   {
     "id": "haojiang-h250",
@@ -463,7 +503,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 53000,
     "price": "53,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -477,7 +517,9 @@ const MOTORCYCLES = [
       "weight": "142 كجم",
       "tank": "14 لتر",
       "topSpeed": "125 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": false
   },
   {
     "id": "haojiang-vmax-250",
@@ -485,7 +527,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-cruiser-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 61000,
     "price": "61,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -499,7 +541,9 @@ const MOTORCYCLES = [
       "weight": "145 كجم",
       "tank": "14 لتر",
       "topSpeed": "128 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-cruiser-200.jpg",
+    "lightStage": false
   },
   {
     "id": "haojiang-flamingo",
@@ -507,7 +551,7 @@ const MOTORCYCLES = [
     "brand": "Haojiang",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://image.made-in-china.com/2f0j00pGDesJYhHBzr/Hj150-4-Jumbo-Motorcycle-for-Egypt-Similar-Design-to-Haojue-Haojiang-Double-Muffler.jpg",
     "priceNum": 42500,
     "price": "42,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -521,7 +565,9 @@ const MOTORCYCLES = [
       "weight": "115 كجم",
       "tank": "11 لتر",
       "topSpeed": "100 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "halawa-alicanto",
@@ -529,7 +575,7 @@ const MOTORCYCLES = [
     "brand": "Halawa",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/4c4a8c66-5df2-4d8b-bffb-0ddca1b8d9fc/large.jpg",
     "priceNum": 49500,
     "price": "49,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -543,7 +589,9 @@ const MOTORCYCLES = [
       "weight": "134 كجم",
       "tank": "13 لتر",
       "topSpeed": "115 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "halawa-express-150",
@@ -551,7 +599,7 @@ const MOTORCYCLES = [
     "brand": "Halawa",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/eae8cc73-9ead-405e-ad5a-98f904204558/large.jpg",
     "priceNum": 43000,
     "price": "43,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -565,7 +613,9 @@ const MOTORCYCLES = [
       "weight": "120 كجم",
       "tank": "12 لتر",
       "topSpeed": "105 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "halawa-taiger-200",
@@ -573,7 +623,7 @@ const MOTORCYCLES = [
     "brand": "Halawa",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/ClassifiedMotorcycles/org_70c48c68-3f56-4c52-8e91-60784470d821.jpeg",
     "priceNum": 54000,
     "price": "54,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -587,7 +637,9 @@ const MOTORCYCLES = [
       "weight": "135 كجم",
       "tank": "13 لتر",
       "topSpeed": "118 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": false
   },
   {
     "id": "wing-150",
@@ -595,7 +647,7 @@ const MOTORCYCLES = [
     "brand": "Wing",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/22cb3e16-3d07-477c-9fe5-d5f63c2bb545/medium.jpg",
     "priceNum": 40500,
     "price": "40,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -609,7 +661,9 @@ const MOTORCYCLES = [
       "weight": "116 كجم",
       "tank": "11 لتر",
       "topSpeed": "100 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "wing-200",
@@ -617,7 +671,7 @@ const MOTORCYCLES = [
     "brand": "Wing",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://image.made-in-china.com/2f0j00pGDesJYhHBzr/Hj150-4-Jumbo-Motorcycle-for-Egypt-Similar-Design-to-Haojue-Haojiang-Double-Muffler.jpg",
     "priceNum": 45500,
     "price": "45,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -631,7 +685,9 @@ const MOTORCYCLES = [
       "weight": "124 كجم",
       "tank": "12 لتر",
       "topSpeed": "112 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "benelli-vlr-150",
@@ -639,7 +695,7 @@ const MOTORCYCLES = [
     "brand": "Benelli",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.keeway.com/benelli-3-0/media/8866/conversions/2560x2180-hd.png?x-oss-process=image/resize,w_1920,limit_1/quality,q_80/format,webp",
     "priceNum": 62000,
     "price": "62,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -653,7 +709,9 @@ const MOTORCYCLES = [
       "weight": "132 كجم",
       "tank": "14 لتر",
       "topSpeed": "115 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "benelli-vlr-200",
@@ -661,7 +719,7 @@ const MOTORCYCLES = [
     "brand": "Benelli",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.keeway.com/benelli-3-0/media/8866/conversions/2560x2180-hd.png?x-oss-process=image/resize,w_1920,limit_1/quality,q_80/format,webp",
     "priceNum": 65000,
     "price": "65,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -675,7 +733,9 @@ const MOTORCYCLES = [
       "weight": "136 كجم",
       "tank": "14 لتر",
       "topSpeed": "125 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "benelli-tnt-150",
@@ -683,7 +743,7 @@ const MOTORCYCLES = [
     "brand": "Benelli",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.keeway.com/benelli-3-0/media/8359/conversions/2560x2180-(1)-hd.png?x-oss-process=image/resize,w_1920,limit_1/quality,q_80/format,webp",
     "priceNum": 58500,
     "price": "58,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -697,7 +757,9 @@ const MOTORCYCLES = [
       "weight": "121 كجم",
       "tank": "13.5 لتر",
       "topSpeed": "115 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "benelli-tnt-250-eco",
@@ -705,7 +767,7 @@ const MOTORCYCLES = [
     "brand": "Benelli",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.keeway.com/benelli-3-0/media/8353/conversions/TNT-150i-[Before-2020]-White-hd.png?x-oss-process=image/resize,w_1920,limit_1/quality,q_80/format,webp",
     "priceNum": 76000,
     "price": "76,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -719,7 +781,9 @@ const MOTORCYCLES = [
       "weight": "155 كجم",
       "tank": "17 لتر",
       "topSpeed": "145 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "benelli-vlm-200",
@@ -727,7 +791,7 @@ const MOTORCYCLES = [
     "brand": "Benelli",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.keeway.com/benelli-3-0/media/8866/conversions/2560x2180-hd.png?x-oss-process=image/resize,w_1920,limit_1/quality,q_80/format,webp",
     "priceNum": 77900,
     "price": "77,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -741,7 +805,9 @@ const MOTORCYCLES = [
       "weight": "140 كجم",
       "tank": "17 لتر",
       "topSpeed": "122 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "keeway-rks-150",
@@ -749,7 +815,7 @@ const MOTORCYCLES = [
     "brand": "Keeway",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.keeway.com/benelli-3-0/media/8866/conversions/2560x2180-hd.png?x-oss-process=image/resize,w_1920,limit_1/quality,q_80/format,webp",
     "priceNum": 51000,
     "price": "51,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -763,7 +829,9 @@ const MOTORCYCLES = [
       "weight": "127 كجم",
       "tank": "16 لتر",
       "topSpeed": "110 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "keeway-rke-150",
@@ -771,7 +839,7 @@ const MOTORCYCLES = [
     "brand": "Keeway",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.keeway.com/benelli-3-0/media/8359/conversions/2560x2180-(1)-hd.png?x-oss-process=image/resize,w_1920,limit_1/quality,q_80/format,webp",
     "priceNum": 49000,
     "price": "49,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -785,7 +853,9 @@ const MOTORCYCLES = [
       "weight": "125 كجم",
       "tank": "15 لتر",
       "topSpeed": "108 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "keeway-superlight-200",
@@ -793,7 +863,7 @@ const MOTORCYCLES = [
     "brand": "Keeway",
     "year": "2026",
     "category": "cruiser",
-    "image": "images/economy-cruiser-200.jpg",
+    "image": "https://contactcars.fra1.cdn.digitaloceanspaces.com/contactcars-production/Images/Large/Trims/69258d3d328c4d9996b70233f8b48519_93246852-049d-4fb9-bd43-5881200876bf.jpeg",
     "priceNum": 77000,
     "price": "77,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -807,7 +877,9 @@ const MOTORCYCLES = [
       "weight": "134 كجم",
       "tank": "15 لتر",
       "topSpeed": "115 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-cruiser-200.jpg",
+    "lightStage": true
   },
   {
     "id": "hawa-r8-150",
@@ -815,7 +887,7 @@ const MOTORCYCLES = [
     "brand": "Hawa",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/4c4a8c66-5df2-4d8b-bffb-0ddca1b8d9fc/large.jpg",
     "priceNum": 47500,
     "price": "47,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -829,7 +901,9 @@ const MOTORCYCLES = [
       "weight": "128 كجم",
       "tank": "13 لتر",
       "topSpeed": "110 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "vigorey-150",
@@ -837,7 +911,7 @@ const MOTORCYCLES = [
     "brand": "Vigorey",
     "year": "2026",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/22cb3e16-3d07-477c-9fe5-d5f63c2bb545/medium.jpg",
     "priceNum": 45000,
     "price": "45,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -851,7 +925,9 @@ const MOTORCYCLES = [
       "weight": "119 كجم",
       "tank": "12 لتر",
       "topSpeed": "105 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "wuyang-150",
@@ -859,7 +935,7 @@ const MOTORCYCLES = [
     "brand": "Wuyang",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/eae8cc73-9ead-405e-ad5a-98f904204558/large.jpg",
     "priceNum": 41500,
     "price": "41,500 ج.م",
     "priceNote": "سعر استرشادي",
@@ -873,7 +949,9 @@ const MOTORCYCLES = [
       "weight": "117 كجم",
       "tank": "11.5 لتر",
       "topSpeed": "100 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "haoji-ka-150",
@@ -881,7 +959,7 @@ const MOTORCYCLES = [
     "brand": "Haoji",
     "year": "2025",
     "category": "economy",
-    "image": "images/economy-commuter.jpg",
+    "image": "https://image.made-in-china.com/2f0j00pGDesJYhHBzr/Hj150-4-Jumbo-Motorcycle-for-Egypt-Similar-Design-to-Haojue-Haojiang-Double-Muffler.jpg",
     "priceNum": 42000,
     "price": "42,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -895,7 +973,9 @@ const MOTORCYCLES = [
       "weight": "118 كجم",
       "tank": "12 لتر",
       "topSpeed": "102 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-commuter.jpg",
+    "lightStage": true
   },
   {
     "id": "hawa-marino-classic",
@@ -903,7 +983,7 @@ const MOTORCYCLES = [
     "brand": "Hawa",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://stores.wheels-scooters.com/api/uploads/a49c9a689f9a80957698ae77.jpg",
     "priceNum": 49000,
     "price": "49,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -917,7 +997,9 @@ const MOTORCYCLES = [
       "weight": "105 كجم",
       "tank": "5.5 لتر",
       "topSpeed": "90 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "hawa-marino-sport",
@@ -925,7 +1007,7 @@ const MOTORCYCLES = [
     "brand": "Hawa",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://stores.wheels-scooters.com/api/uploads/0e806a7c325cf5f964248c33.jpg",
     "priceNum": 52000,
     "price": "52,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -939,7 +1021,9 @@ const MOTORCYCLES = [
       "weight": "108 كجم",
       "tank": "6 لتر",
       "topSpeed": "92 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "hawa-xmax-150",
@@ -947,7 +1031,7 @@ const MOTORCYCLES = [
     "brand": "Hawa",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/5fabb445-6e31-4037-a5fe-d725796bee4a/full.png",
     "priceNum": 56000,
     "price": "56,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -961,7 +1045,9 @@ const MOTORCYCLES = [
       "weight": "112 كجم",
       "tank": "6.5 لتر",
       "topSpeed": "95 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-orbit-2-150",
@@ -969,7 +1055,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://stores.wheels-scooters.com/api/uploads/0696b5dfdc6dd3b7de39ca06.jpg?w=1200",
     "priceNum": 59900,
     "price": "59,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -983,7 +1069,9 @@ const MOTORCYCLES = [
       "weight": "114 كجم",
       "tank": "5.7 لتر",
       "topSpeed": "95 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-fiddle-2-150",
@@ -991,7 +1079,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://stores.wheels-scooters.com/api/uploads/a49c9a689f9a80957698ae77.jpg",
     "priceNum": 64700,
     "price": "64,700 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1005,7 +1093,9 @@ const MOTORCYCLES = [
       "weight": "116 كجم",
       "tank": "6.5 لتر",
       "topSpeed": "98 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-jet-4-150",
@@ -1013,7 +1103,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://stores.wheels-scooters.com/api/uploads/0e806a7c325cf5f964248c33.jpg",
     "priceNum": 68900,
     "price": "68,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1027,7 +1117,9 @@ const MOTORCYCLES = [
       "weight": "118 كجم",
       "tank": "5.5 لتر",
       "topSpeed": "100 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-symphony-sr-150",
@@ -1035,7 +1127,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/0d7e2521-e4e3-4f91-a11e-fac3ed25fb98/large.jpg",
     "priceNum": 79900,
     "price": "79,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1049,7 +1141,9 @@ const MOTORCYCLES = [
       "weight": "121 كجم",
       "tank": "6 لتر",
       "topSpeed": "102 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-symphony-sr-200",
@@ -1057,7 +1151,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/0d7e2521-e4e3-4f91-a11e-fac3ed25fb98/large.jpg",
     "priceNum": 84900,
     "price": "84,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1071,7 +1165,9 @@ const MOTORCYCLES = [
       "weight": "123 كجم",
       "tank": "6.5 لتر",
       "topSpeed": "110 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-symphony-st-200",
@@ -1079,7 +1175,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/0d7e2521-e4e3-4f91-a11e-fac3ed25fb98/large.jpg",
     "priceNum": 83900,
     "price": "83,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1093,7 +1189,9 @@ const MOTORCYCLES = [
       "weight": "125 كجم",
       "tank": "7.5 لتر",
       "topSpeed": "110 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-fiddle-3-150",
@@ -1101,7 +1199,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://sym.co.za/wp-content/uploads/2023/04/Fiddle-II-Dark-Blue.jpg",
     "priceNum": 85400,
     "price": "85,400 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1115,7 +1213,9 @@ const MOTORCYCLES = [
       "weight": "120 كجم",
       "tank": "6.5 لتر",
       "topSpeed": "105 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-fiddle-4-200",
@@ -1123,7 +1223,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/f5e48aa4-7ac0-4031-9f28-42382a9c3459/full.png",
     "priceNum": 89900,
     "price": "89,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1137,7 +1237,9 @@ const MOTORCYCLES = [
       "weight": "124 كجم",
       "tank": "6.2 لتر",
       "topSpeed": "112 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-jet-14-150",
@@ -1145,7 +1247,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://legion-images.hatla2ee.com/original_image/5fabb445-6e31-4037-a5fe-d725796bee4a/full.png",
     "priceNum": 101900,
     "price": "101,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1159,7 +1261,9 @@ const MOTORCYCLES = [
       "weight": "128 كجم",
       "tank": "7.5 لتر",
       "topSpeed": "108 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-jet-14-200",
@@ -1167,7 +1271,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://xtremesym.co.za/wp-content/uploads/2023/05/Xtreme-SYM-JET-14-200-2.jpg",
     "priceNum": 122000,
     "price": "122,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1181,7 +1285,9 @@ const MOTORCYCLES = [
       "weight": "130 كجم",
       "tank": "7.5 لتر",
       "topSpeed": "115 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": false
   },
   {
     "id": "sym-cruisym-300",
@@ -1189,7 +1295,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/WH.webp",
     "priceNum": 274900,
     "price": "274,900 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1203,7 +1309,9 @@ const MOTORCYCLES = [
       "weight": "194 كجم",
       "tank": "12 لتر",
       "topSpeed": "138 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "kymco-xciting-vs400",
@@ -1211,7 +1319,7 @@ const MOTORCYCLES = [
     "brand": "Kymco",
     "year": "2025",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://cyclesdevos.be/wp-content/uploads/2022/07/maxi-xciting-vs-400_48-1374x917-c-f.jpg",
     "priceNum": 400000,
     "price": "400,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1225,7 +1333,9 @@ const MOTORCYCLES = [
       "weight": "213 كجم",
       "tank": "12.5 لتر",
       "topSpeed": "150 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": false
   },
   {
     "id": "yamaha-tmax-560",
@@ -1233,7 +1343,7 @@ const MOTORCYCLES = [
     "brand": "Yamaha",
     "year": "2026",
     "category": "scooter",
-    "image": "images/scooter-urban.jpg",
+    "image": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XP500A/2026-Yamaha-XP500A-EU-Tech_Kamo-Studio-001-03.jpg",
     "priceNum": 720000,
     "price": "720,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1247,7 +1357,9 @@ const MOTORCYCLES = [
       "weight": "218 كجم",
       "tank": "15 لتر",
       "topSpeed": "175 كم/س"
-    }
+    },
+    "fallbackImage": "images/scooter-urban.jpg",
+    "lightStage": true
   },
   {
     "id": "tvs-apache-rtr-160",
@@ -1255,7 +1367,7 @@ const MOTORCYCLES = [
     "brand": "TVS",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://www.tvsmotor.com/tvs-apache/-/media/Brand-Pages/Apache/Apache-RTR/APACHE-RTR-200-4V-1Ch-ABS/Concept/webp-images/Apache-200-4V--Profile-Shot---977-x-644-Pix.webp",
     "priceNum": 69990,
     "price": "69,990 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1269,7 +1381,9 @@ const MOTORCYCLES = [
       "weight": "138 كجم",
       "tank": "12 لتر",
       "topSpeed": "118 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "tvs-apache-rtr-200",
@@ -1277,7 +1391,7 @@ const MOTORCYCLES = [
     "brand": "TVS",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://www.bikewale.com/n/do6tehb_1868269.jpg",
     "priceNum": 96100,
     "price": "96,100 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1291,7 +1405,9 @@ const MOTORCYCLES = [
       "weight": "152 كجم",
       "tank": "12 لتر",
       "topSpeed": "128 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "sym-nhx-200",
@@ -1299,7 +1415,7 @@ const MOTORCYCLES = [
     "brand": "SYM",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.keeway.com/benelli-3-0/media/8359/conversions/2560x2180-(1)-hd.png?x-oss-process=image/resize,w_1920,limit_1/quality,q_80/format,webp",
     "priceNum": 114700,
     "price": "114,700 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1313,7 +1429,9 @@ const MOTORCYCLES = [
       "weight": "146 كجم",
       "tank": "11 لتر",
       "topSpeed": "125 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "bajaj-pulsar-n160",
@@ -1321,7 +1439,7 @@ const MOTORCYCLES = [
     "brand": "Bajaj",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.bajajauto.com/en-lk/-/media/globalbajajauto/common-media/product-detail-page-banners/pulsar/ns-200-nepal.webp",
     "priceNum": 92000,
     "price": "92,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1335,7 +1453,9 @@ const MOTORCYCLES = [
       "weight": "154 كجم",
       "tank": "14 لتر",
       "topSpeed": "120 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "bajaj-pulsar-ns200",
@@ -1343,7 +1463,7 @@ const MOTORCYCLES = [
     "brand": "Bajaj",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://cdn.bajajauto.com/en-lk/-/media/globalbajajauto/common-media/product-detail-page-banners/pulsar/ns-200-nepal.webp",
     "priceNum": 118000,
     "price": "118,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1357,7 +1477,9 @@ const MOTORCYCLES = [
       "weight": "158 كجم",
       "tank": "12 لتر",
       "topSpeed": "136 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "cfmoto-250nk",
@@ -1365,7 +1487,7 @@ const MOTORCYCLES = [
     "brand": "CFMoto",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_DET_KTM-2026-naked-bikes-390-duke-black-adjustability_%23SALL_%23AEPI_%23V1.png",
     "priceNum": 145000,
     "price": "145,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1379,7 +1501,9 @@ const MOTORCYCLES = [
       "weight": "151 كجم",
       "tank": "12.5 لتر",
       "topSpeed": "142 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "cfmoto-300sr",
@@ -1387,7 +1511,7 @@ const MOTORCYCLES = [
     "brand": "CFMoto",
     "year": "2025",
     "category": "sport",
-    "image": "images/kawasaki-zx10r.jpg",
+    "image": "https://www.cfmoto.com/content/dam/cfmoto/site/global/product/motorcycle/sr---sport-racing/450sr-s/2024/outdoor/CFMOTO_450SR-S_Action_1.jpg",
     "priceNum": 185000,
     "price": "185,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1401,7 +1525,9 @@ const MOTORCYCLES = [
       "weight": "165 كجم",
       "tank": "12 لتر",
       "topSpeed": "155 كم/س"
-    }
+    },
+    "fallbackImage": "images/kawasaki-zx10r.jpg",
+    "lightStage": false
   },
   {
     "id": "cfmoto-450sr",
@@ -1409,7 +1535,7 @@ const MOTORCYCLES = [
     "brand": "CFMoto",
     "year": "2026",
     "category": "sport",
-    "image": "images/yamaha-r1.jpg",
+    "image": "https://ridemotorsport.co.za/wp-content/uploads/2025/01/450SR-S-01-Nebula-White.jpg",
     "priceNum": 295000,
     "price": "295,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1423,7 +1549,9 @@ const MOTORCYCLES = [
       "weight": "168 كجم",
       "tank": "14 لتر",
       "topSpeed": "190 كم/س"
-    }
+    },
+    "fallbackImage": "images/yamaha-r1.jpg",
+    "lightStage": true
   },
   {
     "id": "zontes-350r",
@@ -1431,7 +1559,7 @@ const MOTORCYCLES = [
     "brand": "Zontes",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_DET_KTM-2026-naked-bikes-390-duke-black-adjustability_%23SALL_%23AEPI_%23V1.png",
     "priceNum": 220000,
     "price": "220,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1445,7 +1573,9 @@ const MOTORCYCLES = [
       "weight": "178 كجم",
       "tank": "15 لتر",
       "topSpeed": "160 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "benelli-trk-502",
@@ -1453,7 +1583,7 @@ const MOTORCYCLES = [
     "brand": "Benelli",
     "year": "2025",
     "category": "adventure",
-    "image": "images/bmw-r1250gs.jpg",
+    "image": "https://www.badhorsebikes.co.nz/wp-content/uploads/2020/07/BMW-R-1250-GS-Adventure.jpg",
     "priceNum": 315000,
     "price": "315,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1467,7 +1597,9 @@ const MOTORCYCLES = [
       "weight": "235 كجم",
       "tank": "20 لتر",
       "topSpeed": "165 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-r1250gs.jpg",
+    "lightStage": true
   },
   {
     "id": "ktm-duke-200",
@@ -1475,7 +1607,7 @@ const MOTORCYCLES = [
     "brand": "KTM",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_DET_KTM-2026-naked-bikes-390-duke-black-adjustability_%23SALL_%23AEPI_%23V1.png",
     "priceNum": 165000,
     "price": "165,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1489,7 +1621,9 @@ const MOTORCYCLES = [
       "weight": "159 كجم",
       "tank": "13.4 لتر",
       "topSpeed": "142 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "ktm-duke-390",
@@ -1497,7 +1631,7 @@ const MOTORCYCLES = [
     "brand": "KTM",
     "year": "2026",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_DET_KTM-2026-naked-bikes-390-duke-black-adjustability_%23SALL_%23AEPI_%23V1.png",
     "priceNum": 290000,
     "price": "290,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1511,7 +1645,9 @@ const MOTORCYCLES = [
       "weight": "165 كجم",
       "tank": "15 لتر",
       "topSpeed": "170 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "ktm-rc-390",
@@ -1519,7 +1655,7 @@ const MOTORCYCLES = [
     "brand": "KTM",
     "year": "2025",
     "category": "sport",
-    "image": "images/kawasaki-zx10r.jpg",
+    "image": "https://ridemotorsport.co.za/wp-content/uploads/2025/01/450SR-S-01-Nebula-White.jpg",
     "priceNum": 310000,
     "price": "310,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1533,7 +1669,9 @@ const MOTORCYCLES = [
       "weight": "172 كجم",
       "tank": "13.7 لتر",
       "topSpeed": "175 كم/س"
-    }
+    },
+    "fallbackImage": "images/kawasaki-zx10r.jpg",
+    "lightStage": true
   },
   {
     "id": "kawasaki-ninja-400",
@@ -1541,7 +1679,7 @@ const MOTORCYCLES = [
     "brand": "Kawasaki",
     "year": "2025",
     "category": "sport",
-    "image": "images/kawasaki-zx10r.jpg",
+    "image": "https://ultimatemotorcycling.com/wp-content/uploads/2019/10/2020-kawasaki-ninja-400-buyers-guide-2.jpg",
     "priceNum": 340000,
     "price": "340,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1555,7 +1693,9 @@ const MOTORCYCLES = [
       "weight": "168 كجم",
       "tank": "14 لتر",
       "topSpeed": "185 كم/س"
-    }
+    },
+    "fallbackImage": "images/kawasaki-zx10r.jpg",
+    "lightStage": false
   },
   {
     "id": "kawasaki-ninja-650",
@@ -1563,7 +1703,7 @@ const MOTORCYCLES = [
     "brand": "Kawasaki",
     "year": "2025",
     "category": "sport",
-    "image": "images/kawasaki-zx10r.jpg",
+    "image": "https://ultimatemotorcycling.com/wp-content/uploads/2019/10/2020-kawasaki-ninja-400-buyers-guide-2.jpg",
     "priceNum": 460000,
     "price": "460,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1577,7 +1717,9 @@ const MOTORCYCLES = [
       "weight": "193 كجم",
       "tank": "15 لتر",
       "topSpeed": "210 كم/س"
-    }
+    },
+    "fallbackImage": "images/kawasaki-zx10r.jpg",
+    "lightStage": false
   },
   {
     "id": "yamaha-mt-03",
@@ -1585,7 +1727,7 @@ const MOTORCYCLES = [
     "brand": "Yamaha",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://cdn-tp3.mozu.com/27878-44719/cms/44719/files/3824f34b-9027-40f1-9ce6-4168f66634ca",
     "priceNum": 295000,
     "price": "295,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1599,7 +1741,9 @@ const MOTORCYCLES = [
       "weight": "169 كجم",
       "tank": "14 لتر",
       "topSpeed": "170 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "yamaha-yzf-r3",
@@ -1607,7 +1751,7 @@ const MOTORCYCLES = [
     "brand": "Yamaha",
     "year": "2025",
     "category": "sport",
-    "image": "images/yamaha-r1.jpg",
+    "image": "https://cdpcdn.dx1app.com/products/USA/YA/2025/MC/SUPERSPORT/YZF-R1/50/MATTE_RAVEN_BLACK/2000000001.jpg",
     "priceNum": 315000,
     "price": "315,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1621,7 +1765,9 @@ const MOTORCYCLES = [
       "weight": "169 كجم",
       "tank": "14 لتر",
       "topSpeed": "180 كم/س"
-    }
+    },
+    "fallbackImage": "images/yamaha-r1.jpg",
+    "lightStage": true
   },
   {
     "id": "yamaha-mt-07",
@@ -1629,7 +1775,7 @@ const MOTORCYCLES = [
     "brand": "Yamaha",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://cdn-tp3.mozu.com/27878-44719/cms/44719/files/3824f34b-9027-40f1-9ce6-4168f66634ca",
     "priceNum": 470000,
     "price": "470,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1643,7 +1789,9 @@ const MOTORCYCLES = [
       "weight": "184 كجم",
       "tank": "14 لتر",
       "topSpeed": "215 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "honda-cb500f",
@@ -1651,7 +1799,7 @@ const MOTORCYCLES = [
     "brand": "Honda",
     "year": "2025",
     "category": "naked",
-    "image": "images/economy-naked-200.jpg",
+    "image": "https://www.honda.co.uk/content/dam/central/motorcycles/colour-picker/street/cb650r/cb650r_stnd_ec_2026/nh-436m_matte_gunpowder_black_metallic/26YM_CB650R_E-Clutch_NH-436M_MatGunpowderBlackMetallic_Studio_RHS.png",
     "priceNum": 360000,
     "price": "360,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1665,7 +1813,9 @@ const MOTORCYCLES = [
       "weight": "189 كجم",
       "tank": "17.1 لتر",
       "topSpeed": "180 كم/س"
-    }
+    },
+    "fallbackImage": "images/economy-naked-200.jpg",
+    "lightStage": true
   },
   {
     "id": "honda-cbr500r",
@@ -1673,7 +1823,7 @@ const MOTORCYCLES = [
     "brand": "Honda",
     "year": "2025",
     "category": "sport",
-    "image": "images/bmw-s1000rr.jpg",
+    "image": "https://ultimatemotorcycling.com/wp-content/uploads/2019/10/2020-kawasaki-ninja-400-buyers-guide-2.jpg",
     "priceNum": 390000,
     "price": "390,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1687,7 +1837,9 @@ const MOTORCYCLES = [
       "weight": "192 كجم",
       "tank": "17.1 لتر",
       "topSpeed": "185 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-s1000rr.jpg",
+    "lightStage": false
   },
   {
     "id": "honda-cb650r",
@@ -1695,7 +1847,7 @@ const MOTORCYCLES = [
     "brand": "Honda",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://www.honda.co.uk/content/dam/central/motorcycles/colour-picker/street/cb650r/cb650r_stnd_ec_2026/nh-436m_matte_gunpowder_black_metallic/26YM_CB650R_E-Clutch_NH-436M_MatGunpowderBlackMetallic_Studio_RHS.png",
     "priceNum": 530000,
     "price": "530,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1709,7 +1861,9 @@ const MOTORCYCLES = [
       "weight": "205 كجم",
       "tank": "15.4 لتر",
       "topSpeed": "225 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "suzuki-vstrom-650",
@@ -1717,7 +1871,7 @@ const MOTORCYCLES = [
     "brand": "Suzuki",
     "year": "2025",
     "category": "adventure",
-    "image": "images/bmw-r1250gs.jpg",
+    "image": "https://www.badhorsebikes.co.nz/wp-content/uploads/2020/07/BMW-R-1250-GS-Adventure.jpg",
     "priceNum": 490000,
     "price": "490,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1731,7 +1885,9 @@ const MOTORCYCLES = [
       "weight": "216 كجم",
       "tank": "20 لتر",
       "topSpeed": "195 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-r1250gs.jpg",
+    "lightStage": true
   },
   {
     "id": "kawasaki-z650",
@@ -1739,7 +1895,7 @@ const MOTORCYCLES = [
     "brand": "Kawasaki",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://kawasaki-global-admin.com/ContentStorage/KMC/ProductTopFeature/1486/e5001ce5-b54c-4131-b8f7-47b7ed3ff89f.jpg?w=1530",
     "priceNum": 420000,
     "price": "420,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1753,7 +1909,9 @@ const MOTORCYCLES = [
       "weight": "188 كجم",
       "tank": "15 لتر",
       "topSpeed": "205 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": false
   },
   {
     "id": "aprilia-rs660",
@@ -1761,7 +1919,7 @@ const MOTORCYCLES = [
     "brand": "Aprilia",
     "year": "2025",
     "category": "sport",
-    "image": "images/hero-panigale-v4s.jpg",
+    "image": "https://images.ctfassets.net/x7j9qwvpvr5s/1i8ol9Olr1gmLQ1gbmoqy3/f0f24e13ce349c0f1c32a07a13e2996a/Panigale-V2-S-MY25-Model-Preview-1050x650.png",
     "priceNum": 580000,
     "price": "580,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1775,7 +1933,9 @@ const MOTORCYCLES = [
       "weight": "183 كجم",
       "tank": "15 لتر",
       "topSpeed": "230 كم/س"
-    }
+    },
+    "fallbackImage": "images/hero-panigale-v4s.jpg",
+    "lightStage": true
   },
   {
     "id": "ducati-panigale-v4s",
@@ -1783,7 +1943,7 @@ const MOTORCYCLES = [
     "brand": "Ducati",
     "year": "2026",
     "category": "sport",
-    "image": "images/hero-panigale-v4s.jpg",
+    "image": "https://images.ctfassets.net/x7j9qwvpvr5s/2PFSOIP2nKBl8XohmZY0x7/03e48b3514cb7eba4cb86ba10c15f66e/MY27-V24A-overview-hotspot-1920x1189.jpg",
     "priceNum": 1550000,
     "price": "1,550,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1797,7 +1957,9 @@ const MOTORCYCLES = [
       "weight": "187 كجم",
       "tank": "17 لتر",
       "topSpeed": "+300 كم/س"
-    }
+    },
+    "fallbackImage": "images/hero-panigale-v4s.jpg",
+    "lightStage": false
   },
   {
     "id": "ducati-panigale-v2",
@@ -1805,7 +1967,7 @@ const MOTORCYCLES = [
     "brand": "Ducati",
     "year": "2025",
     "category": "sport",
-    "image": "images/hero-panigale-v4s.jpg",
+    "image": "https://images.ctfassets.net/x7j9qwvpvr5s/1i8ol9Olr1gmLQ1gbmoqy3/f0f24e13ce349c0f1c32a07a13e2996a/Panigale-V2-S-MY25-Model-Preview-1050x650.png",
     "priceNum": 1100000,
     "price": "1,100,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1819,7 +1981,9 @@ const MOTORCYCLES = [
       "weight": "200 كجم",
       "tank": "17 لتر",
       "topSpeed": "270 كم/س"
-    }
+    },
+    "fallbackImage": "images/hero-panigale-v4s.jpg",
+    "lightStage": true
   },
   {
     "id": "ducati-streetfighter-v4",
@@ -1827,7 +1991,7 @@ const MOTORCYCLES = [
     "brand": "Ducati",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://images.ctfassets.net/x7j9qwvpvr5s/uOFp6HHV45VwWr8rdteNc/68e560bedd5f78d60593e34a546fe905/Streetfighter-V4-S-MY25-360_0017_it-18.png?fm=webp&q=95",
     "priceNum": 1350000,
     "price": "1,350,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1841,7 +2005,9 @@ const MOTORCYCLES = [
       "weight": "197 كجم",
       "tank": "16 لتر",
       "topSpeed": "285 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "ducati-monster",
@@ -1849,7 +2015,7 @@ const MOTORCYCLES = [
     "brand": "Ducati",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://images.ctfassets.net/x7j9qwvpvr5s/5VogkcDD4nbh6RtTImiRxe/c59aa525f9bff167b3bf09df8a82a711/Monster-937-MNB-MY22-Model-Preview-1050x650-v06.png?fm=webp&q=80",
     "priceNum": 790000,
     "price": "790,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1863,7 +2029,9 @@ const MOTORCYCLES = [
       "weight": "188 كجم",
       "tank": "14 لتر",
       "topSpeed": "235 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "ducati-multistrada-v4",
@@ -1871,7 +2039,7 @@ const MOTORCYCLES = [
     "brand": "Ducati",
     "year": "2026",
     "category": "adventure",
-    "image": "images/bmw-r1250gs.jpg",
+    "image": "https://desmoadventure.com/wp-content/uploads/2024/11/BMW-R-1300-GS-Adventure-ASA-png.png",
     "priceNum": 1620000,
     "price": "1,620,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1885,7 +2053,9 @@ const MOTORCYCLES = [
       "weight": "243 كجم",
       "tank": "22 لتر",
       "topSpeed": "260 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-r1250gs.jpg",
+    "lightStage": true
   },
   {
     "id": "bmw-s1000rr",
@@ -1893,7 +2063,7 @@ const MOTORCYCLES = [
     "brand": "BMW",
     "year": "2026",
     "category": "sport",
-    "image": "images/bmw-s1000rr.jpg",
+    "image": "https://ridermagazine.com/wp-content/uploads/2022/09/P90479751_The_new_BMW_S_1000_RRv2.jpg",
     "priceNum": 1650000,
     "price": "1,650,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1907,7 +2077,9 @@ const MOTORCYCLES = [
       "weight": "198 كجم",
       "tank": "16.5 لتر",
       "topSpeed": "303 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-s1000rr.jpg",
+    "lightStage": false
   },
   {
     "id": "bmw-m1000rr",
@@ -1915,7 +2087,7 @@ const MOTORCYCLES = [
     "brand": "BMW",
     "year": "2026",
     "category": "sport",
-    "image": "images/bmw-s1000rr.jpg",
+    "image": "https://www.roadracingworld.com/wp-content/uploads/2022/10/P90481290_The_new_BMW_M_1000_RR_1665448282-e1665448301851.jpg",
     "priceNum": 1950000,
     "price": "1,950,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1929,7 +2101,9 @@ const MOTORCYCLES = [
       "weight": "192 كجم",
       "tank": "16.5 لتر",
       "topSpeed": "314 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-s1000rr.jpg",
+    "lightStage": false
   },
   {
     "id": "bmw-r1250gs",
@@ -1937,7 +2111,7 @@ const MOTORCYCLES = [
     "brand": "BMW",
     "year": "2025",
     "category": "adventure",
-    "image": "images/bmw-r1250gs.jpg",
+    "image": "https://www.badhorsebikes.co.nz/wp-content/uploads/2020/07/BMW-R-1250-GS-Adventure.jpg",
     "priceNum": 1480000,
     "price": "1,480,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1951,7 +2125,9 @@ const MOTORCYCLES = [
       "weight": "268 كجم",
       "tank": "30 لتر",
       "topSpeed": "200 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-r1250gs.jpg",
+    "lightStage": true
   },
   {
     "id": "bmw-r1300gs",
@@ -1959,7 +2135,7 @@ const MOTORCYCLES = [
     "brand": "BMW",
     "year": "2026",
     "category": "adventure",
-    "image": "images/bmw-r1250gs.jpg",
+    "image": "https://desmoadventure.com/wp-content/uploads/2024/11/BMW-R-1300-GS-Adventure-ASA-png.png",
     "priceNum": 1720000,
     "price": "1,720,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1973,7 +2149,9 @@ const MOTORCYCLES = [
       "weight": "237 كجم",
       "tank": "19 لتر",
       "topSpeed": "225 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-r1250gs.jpg",
+    "lightStage": true
   },
   {
     "id": "bmw-f900r",
@@ -1981,7 +2159,7 @@ const MOTORCYCLES = [
     "brand": "BMW",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://www.honda.co.uk/content/dam/central/motorcycles/colour-picker/street/cb650r/cb650r_stnd_ec_2026/nh-436m_matte_gunpowder_black_metallic/26YM_CB650R_E-Clutch_NH-436M_MatGunpowderBlackMetallic_Studio_RHS.png",
     "priceNum": 760000,
     "price": "760,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -1995,7 +2173,9 @@ const MOTORCYCLES = [
       "weight": "211 كجم",
       "tank": "13 لتر",
       "topSpeed": "220 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "yamaha-yzf-r1",
@@ -2003,7 +2183,7 @@ const MOTORCYCLES = [
     "brand": "Yamaha",
     "year": "2025",
     "category": "sport",
-    "image": "images/yamaha-r1.jpg",
+    "image": "https://cdpcdn.dx1app.com/products/USA/YA/2025/MC/SUPERSPORT/YZF-R1/50/MATTE_RAVEN_BLACK/2000000001.jpg",
     "priceNum": 980000,
     "price": "980,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2017,7 +2197,9 @@ const MOTORCYCLES = [
       "weight": "201 كجم",
       "tank": "17 لتر",
       "topSpeed": "299 كم/س"
-    }
+    },
+    "fallbackImage": "images/yamaha-r1.jpg",
+    "lightStage": true
   },
   {
     "id": "yamaha-mt-09",
@@ -2025,7 +2207,7 @@ const MOTORCYCLES = [
     "brand": "Yamaha",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://cdn-tp3.mozu.com/27878-44719/cms/44719/files/3824f34b-9027-40f1-9ce6-4168f66634ca",
     "priceNum": 690000,
     "price": "690,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2039,7 +2221,9 @@ const MOTORCYCLES = [
       "weight": "193 كجم",
       "tank": "14 لتر",
       "topSpeed": "235 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "yamaha-mt-10",
@@ -2047,7 +2231,7 @@ const MOTORCYCLES = [
     "brand": "Yamaha",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://cdn-tp3.mozu.com/27878-44719/cms/44719/files/3824f34b-9027-40f1-9ce6-4168f66634ca",
     "priceNum": 940000,
     "price": "940,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2061,7 +2245,9 @@ const MOTORCYCLES = [
       "weight": "212 كجم",
       "tank": "17 لتر",
       "topSpeed": "265 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": true
   },
   {
     "id": "kawasaki-zx10r",
@@ -2069,7 +2255,7 @@ const MOTORCYCLES = [
     "brand": "Kawasaki",
     "year": "2025",
     "category": "sport",
-    "image": "images/kawasaki-zx10r.jpg",
+    "image": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/9849/94291581-9dee-4aa1-aba5-ef4c649d5363.png?w=675",
     "priceNum": 950000,
     "price": "950,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2083,7 +2269,9 @@ const MOTORCYCLES = [
       "weight": "207 كجم",
       "tank": "17 لتر",
       "topSpeed": "299 كم/س"
-    }
+    },
+    "fallbackImage": "images/kawasaki-zx10r.jpg",
+    "lightStage": true
   },
   {
     "id": "kawasaki-z900",
@@ -2091,7 +2279,7 @@ const MOTORCYCLES = [
     "brand": "Kawasaki",
     "year": "2025",
     "category": "naked",
-    "image": "images/ducati-streetfighter-v4.jpg",
+    "image": "https://kawasaki-global-admin.com/ContentStorage/KMC/ProductTopFeature/1486/e5001ce5-b54c-4131-b8f7-47b7ed3ff89f.jpg?w=1530",
     "priceNum": 640000,
     "price": "640,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2105,7 +2293,9 @@ const MOTORCYCLES = [
       "weight": "212 كجم",
       "tank": "17 لتر",
       "topSpeed": "245 كم/س"
-    }
+    },
+    "fallbackImage": "images/ducati-streetfighter-v4.jpg",
+    "lightStage": false
   },
   {
     "id": "kawasaki-zx6r",
@@ -2113,7 +2303,7 @@ const MOTORCYCLES = [
     "brand": "Kawasaki",
     "year": "2025",
     "category": "sport",
-    "image": "images/kawasaki-zx10r.jpg",
+    "image": "https://kawasaki-global-admin.com/ContentStorage/CKM/Products/5484/d3b7635c-e3bf-48f9-8f8b-6c71786bc131.png?w=767",
     "priceNum": 720000,
     "price": "720,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2127,7 +2317,9 @@ const MOTORCYCLES = [
       "weight": "198 كجم",
       "tank": "17 لتر",
       "topSpeed": "265 كم/س"
-    }
+    },
+    "fallbackImage": "images/kawasaki-zx10r.jpg",
+    "lightStage": true
   },
   {
     "id": "suzuki-gsxr1000r",
@@ -2135,7 +2327,7 @@ const MOTORCYCLES = [
     "brand": "Suzuki",
     "year": "2025",
     "category": "sport",
-    "image": "images/bmw-s1000rr.jpg",
+    "image": "https://suzukicycles.com/-/media/project/cycles/images/products/motorcycles/gsx1300r_hayabusa/2025/gallery/159-106_dnx_2400x1600.png?mw=1400&hash=9947E5538B8D87B587397A42D2C853FF",
     "priceNum": 960000,
     "price": "960,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2149,7 +2341,9 @@ const MOTORCYCLES = [
       "weight": "203 كجم",
       "tank": "16 لتر",
       "topSpeed": "299 كم/س"
-    }
+    },
+    "fallbackImage": "images/bmw-s1000rr.jpg",
+    "lightStage": true
   },
   {
     "id": "suzuki-hayabusa",
@@ -2157,7 +2351,7 @@ const MOTORCYCLES = [
     "brand": "Suzuki",
     "year": "2026",
     "category": "sport",
-    "image": "images/hero-panigale-v4s.jpg",
+    "image": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/images/2_bike/sports/img_078_4.jpg",
     "priceNum": 1250000,
     "price": "1,250,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2171,7 +2365,9 @@ const MOTORCYCLES = [
       "weight": "264 كجم",
       "tank": "20 لتر",
       "topSpeed": "299 كم/س"
-    }
+    },
+    "fallbackImage": "images/hero-panigale-v4s.jpg",
+    "lightStage": true
   },
   {
     "id": "harley-sportster-s",
@@ -2179,7 +2375,7 @@ const MOTORCYCLES = [
     "brand": "Harley-Davidson",
     "year": "2025",
     "category": "cruiser",
-    "image": "images/harley-sportster-s.jpg",
+    "image": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/2LypzNqCXonPCYX8o7hQ45/62b0ded73c1c508ac706a607cefb1426/2027-sportster-s-customization-hero-beauty-ls.jpg",
     "priceNum": 1050000,
     "price": "1,050,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2193,7 +2389,9 @@ const MOTORCYCLES = [
       "weight": "228 كجم",
       "tank": "11.8 لتر",
       "topSpeed": "194 كم/س"
-    }
+    },
+    "fallbackImage": "images/harley-sportster-s.jpg",
+    "lightStage": false
   },
   {
     "id": "harley-fat-bob",
@@ -2201,7 +2399,7 @@ const MOTORCYCLES = [
     "brand": "Harley-Davidson",
     "year": "2025",
     "category": "cruiser",
-    "image": "images/harley-sportster-s.jpg",
+    "image": "https://cdn.room58.com/2026/10/24/6592d010c224b67bcb421b4c1931ea19_eec46484986fcc95.jpg",
     "priceNum": 1380000,
     "price": "1,380,000 ج.م",
     "priceNote": "سعر استرشادي",
@@ -2215,7 +2413,9 @@ const MOTORCYCLES = [
       "weight": "306 كجم",
       "tank": "13.6 لتر",
       "topSpeed": "185 كم/س"
-    }
+    },
+    "fallbackImage": "images/harley-sportster-s.jpg",
+    "lightStage": false
   }
 ];
 
@@ -2313,9 +2513,9 @@ function renderBikes() {
     const card = document.createElement("article");
     card.className = "bike-card";
     card.innerHTML = `
-      <div class="bike-media">
+      <div class="bike-media${bike.lightStage ? " light-stage" : ""}">
         <span class="bike-badge">${CATEGORY_LABELS[bike.category]}</span>
-        <img src="${bike.image}" alt="${bike.brand} ${bike.name}" loading="lazy" />
+        <img src="${bike.image}" alt="${bike.brand} ${bike.name}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${bike.fallbackImage}';this.parentElement.classList.remove('light-stage');" />
       </div>
       <div class="bike-body">
         <div class="bike-meta">
@@ -2370,7 +2570,7 @@ function openBikeModal(bikeId) {
   if (!bike) return;
 
   modalContent.innerHTML = `
-    <img src="${bike.image}" alt="${bike.brand} ${bike.name}" class="modal-hero-img" />
+    <img src="${bike.image}" alt="${bike.brand} ${bike.name}" class="modal-hero-img${bike.lightStage ? " light-stage" : ""}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${bike.fallbackImage}';this.classList.remove('light-stage');" />
     <div class="modal-details">
       <div class="modal-top">
         <div>
