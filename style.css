@@ -1137,3 +1137,51 @@ button, input {
     font-size: 0.92rem;
   }
 }
+
+/* أدوات التصفية والترتيب وعدد النتائج لكتالوج 100 موتوسيكل */
+.controls-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.filter-select {
+  padding: 0.6rem 1.05rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: #171416;
+  color: var(--text-main);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  transition: border-color var(--transition);
+}
+
+.filter-select:focus,
+.filter-select:hover {
+  border-color: var(--crimson);
+}
+
+.controls-secondary .search-wrap {
+  flex: 1 1 240px;
+}
+
+.results-count {
+  margin-bottom: 1.25rem;
+  color: #E8A8B0;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.load-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.2rem;
+}
+
+.load-more-wrap[hidden] {
+  display: none;
+}

@@ -1,174 +1,2234 @@
 /* =========================================================
-   معرض المصطفى للموتوسيكلات — البيانات والتفاعلات (Vanilla JS)
+   معرض المصطفى للموتوسيكلات — كتالوج 100 موتوسيكل (Vanilla JS)
    يمكنك تعديل أو إضافة أي موتوسيكل بسهولة من قائمة MOTORCYCLES
    ========================================================= */
 
 const WHATSAPP_NUMBER = "201060491800";
+const PAGE_SIZE = 12;
 
 const CATEGORY_LABELS = {
+  economy: "اقتصادي",
+  scooter: "سكوتر",
   sport: "سبورت",
   naked: "نيكد",
   cruiser: "كروزر",
   adventure: "أدفنشر",
 };
 
-// بيانات الموتوسيكلات (مواصفات حقيقية + أسعار استرشادية بالجنيه المصري)
+// 100 موتوسيكل — تشمل الفئة الاقتصادية (38–78 ألف جنيه)، السكوترات، المتوسطة، والفاخرة
 const MOTORCYCLES = [
   {
-    id: "ducati-panigale-v4s",
-    name: "Panigale V4 S",
-    brand: "Ducati",
-    year: "2026",
-    category: "sport",
-    image: "images/hero-panigale-v4s.jpg",
-    price: "1,550,000 ج.م",
-    priceNote: "سعر استرشادي",
-    shortDesc: "قمة الهندسة الإيطالية لمحبي الأداء الفائق على الطرق والحلبات بنظام تعليق إلكتروني Öhlins.",
-    specs: {
-      engine: "90° V4 Desmosedici Stradale",
-      displacement: "1103 سي سي",
-      power: "216 حصان",
-      torque: "120.9 نيوتن.متر",
-      gearbox: "6 سرعات + Quick Shift",
-      weight: "187 كجم",
-      tank: "17 لتر",
-      topSpeed: "+300 كم/س",
-    },
-    spotlightOnly: true,
+    "id": "bajaj-boxer-bm150",
+    "name": "Boxer BM 150",
+    "brand": "Bajaj",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 55000,
+    "price": "55,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أشهر موتوسيكل عملي واقتصادي في مصر للعمل اليومي وتوفير البنزين.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "12 حصان",
+      "torque": "12.2 نيوتن.متر",
+      "gearbox": "4 أو 5 سرعات",
+      "weight": "123 كجم",
+      "tank": "11 لتر",
+      "topSpeed": "110 كم/س"
+    }
   },
   {
-    id: "bmw-s1000rr",
-    name: "S 1000 RR",
-    brand: "BMW",
-    year: "2026",
-    category: "sport",
-    image: "images/bmw-s1000rr.jpg",
-    price: "1,650,000 ج.م",
-    priceNote: "سعر استرشادي",
-    shortDesc: "سوبر بايك ألمانية بتقنية ShiftCam وأنظمة ثبات متطورة تجمع بين السيطرة الكاملة والتسارع المذهل.",
-    specs: {
-      engine: "4 سلندر خطي تبريد سائل",
-      displacement: "999 سي سي",
-      power: "210 حصان",
-      torque: "113 نيوتن.متر",
-      gearbox: "6 سرعات + Shift Assist",
-      weight: "198 كجم",
-      tank: "16.5 لتر",
-      topSpeed: "303 كم/س",
-    },
+    "id": "bajaj-boxer-x150",
+    "name": "Boxer X 150",
+    "brand": "Bajaj",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 62000,
+    "price": "62,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "نسخة محسنة من بوكسر بمظهر عصري وكاوتش عريض يتحمل الطرق المصرية.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "12 حصان",
+      "torque": "12.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "125 كجم",
+      "tank": "11 لتر",
+      "topSpeed": "110 كم/س"
+    }
   },
   {
-    id: "yamaha-yzf-r1",
-    name: "YZF-R1",
-    brand: "Yamaha",
-    year: "2025",
-    category: "sport",
-    image: "images/yamaha-r1.jpg",
-    price: "980,000 ج.م",
-    priceNote: "سعر استرشادي",
-    shortDesc: "أسطورة يابانية بمحرك Crossplane مستوحى من MotoGP، تمنحك استجابة فورية وصوتاً لا يُنسى.",
-    specs: {
-      engine: "4 سلندر Crossplane",
-      displacement: "998 سي سي",
-      power: "200 حصان",
-      torque: "112.4 نيوتن.متر",
-      gearbox: "6 سرعات",
-      weight: "201 كجم",
-      tank: "17 لتر",
-      topSpeed: "299 كم/س",
-    },
+    "id": "tvs-hlx-150",
+    "name": "HLX 150",
+    "brand": "TVS",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 52300,
+    "price": "52,300 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "موتوسيكل عملي اقتصادي مريح جداً للاستخدام اليومي والدليفري.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "147 سي سي",
+      "power": "12 حصان",
+      "torque": "12.3 نيوتن.متر",
+      "gearbox": "4 أو 5 سرعات",
+      "weight": "122 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "105 كم/س"
+    }
   },
   {
-    id: "kawasaki-zx10r",
-    name: "Ninja ZX-10R",
-    brand: "Kawasaki",
-    year: "2025",
-    category: "sport",
-    image: "images/kawasaki-zx10r.jpg",
-    price: "950,000 ج.م",
-    priceNote: "سعر استرشادي",
-    shortDesc: "بطلة سباقات السوبر بايك بتصميم انسيابي حاد وأنظمة تحكم بالثبات والفرامل للقيادة الرياضية.",
-    specs: {
-      engine: "4 سلندر خطي تبريد سائل",
-      displacement: "998 سي سي",
-      power: "193 حصان",
-      torque: "112 نيوتن.متر",
-      gearbox: "6 سرعات + Quickshifter",
-      weight: "207 كجم",
-      tank: "17 لتر",
-      topSpeed: "299 كم/س",
-    },
+    "id": "tvs-hlx-150f",
+    "name": "HLX 150 F",
+    "brand": "TVS",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 55750,
+    "price": "55,750 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "فئة HLX المحدثة بهيكل متين واقتصاد ممتاز في استهلاك الوقود.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "147 سي سي",
+      "power": "12.1 حصان",
+      "torque": "12.3 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "124 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "108 كم/س"
+    }
   },
   {
-    id: "ducati-streetfighter-v4",
-    name: "Streetfighter V4",
-    brand: "Ducati",
-    year: "2025",
-    category: "naked",
-    image: "images/ducati-streetfighter-v4.jpg",
-    price: "1,350,000 ج.م",
-    priceNote: "سعر استرشادي",
-    shortDesc: "قوة السوبر بايك في قالب نيكد هجومي ومريح للاستخدام داخل المدينة والطرق السريعة.",
-    specs: {
-      engine: "90° V4 Desmosedici Stradale",
-      displacement: "1103 سي سي",
-      power: "208 حصان",
-      torque: "123 نيوتن.متر",
-      gearbox: "6 سرعات + DQS",
-      weight: "197 كجم",
-      tank: "16 لتر",
-      topSpeed: "285 كم/س",
-    },
+    "id": "tvs-xl-100",
+    "name": "XL 100",
+    "brand": "TVS",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 38750,
+    "price": "38,750 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "خفيف الوزن واقتصادي لأقصى درجة للمشاوير القصيرة والعمل.",
+    "specs": {
+      "engine": "1 سلندر 4 أشواط",
+      "displacement": "100 سي سي",
+      "power": "4.3 حصان",
+      "torque": "6.5 نيوتن.متر",
+      "gearbox": "أوتوماتيك",
+      "weight": "89 كجم",
+      "tank": "4 لتر",
+      "topSpeed": "70 كم/س"
+    }
   },
   {
-    id: "harley-sportster-s",
-    name: "Sportster S",
-    brand: "Harley-Davidson",
-    year: "2025",
-    category: "cruiser",
-    image: "images/harley-sportster-s.jpg",
-    price: "1,050,000 ج.م",
-    priceNote: "سعر استرشادي",
-    shortDesc: "كروزر عصرية بعضلات قوية وصوت عميق وإطارات عريضة تمنح حضوراً طاغياً على كل طريق.",
-    specs: {
-      engine: "V-Twin Revolution Max 1250T",
-      displacement: "1252 سي سي",
-      power: "121 حصان",
-      torque: "125 نيوتن.متر",
-      gearbox: "6 سرعات",
-      weight: "228 كجم",
-      tank: "11.8 لتر",
-      topSpeed: "194 كم/س",
-    },
+    "id": "dayun-4-150",
+    "name": "Dayun 4",
+    "brand": "Dayun",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 43500,
+    "price": "43,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أحد أكثر الموتوسيكلات انتشاراً في مصر لسهولة صيانته وتوافر قطع غياره.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11.5 حصان",
+      "torque": "10.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "118 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "105 كم/س"
+    }
   },
   {
-    id: "bmw-r1250gs",
-    name: "R 1250 GS Adventure",
-    brand: "BMW",
-    year: "2025",
-    category: "adventure",
-    image: "images/bmw-r1250gs.jpg",
-    price: "1,480,000 ج.م",
-    priceNote: "سعر استرشادي",
-    shortDesc: "ملك الرحلات الطويلة والمغامرات بفضل المحرك المزدوج Boxer وتجهيزات الحماية والشنط الجانبية.",
-    specs: {
-      engine: "Boxer 2 سلندر ShiftCam",
-      displacement: "1254 سي سي",
-      power: "134 حصان",
-      torque: "143 نيوتن.متر",
-      gearbox: "6 سرعات",
-      weight: "268 كجم",
-      tank: "30 لتر",
-      topSpeed: "200 كم/س",
-    },
+    "id": "dayun-4-200",
+    "name": "Dayun 4 Express",
+    "brand": "Dayun",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 47000,
+    "price": "47,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "محرك أقوى بسعة 200 سي سي مناسب للرحلات اليومية والأحمال.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "14 حصان",
+      "torque": "13.8 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "126 كجم",
+      "tank": "13 لتر",
+      "topSpeed": "115 كم/س"
+    }
   },
+  {
+    "id": "dayun-2-150",
+    "name": "Dayun 2",
+    "brand": "Dayun",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 41000,
+    "price": "41,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "اختيار اقتصادي موثوق للمبتدئين وبميزانية مريحة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11 حصان",
+      "torque": "10 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "115 كجم",
+      "tank": "11 لتر",
+      "topSpeed": "100 كم/س"
+    }
+  },
+  {
+    "id": "dayun-6-150",
+    "name": "Dayun 6",
+    "brand": "Dayun",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 46000,
+    "price": "46,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تصميم كلاسيكي عملي مع مقعد مريح للمشاوير الطويلة داخل المدينة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "12 حصان",
+      "torque": "11 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "120 كجم",
+      "tank": "13 لتر",
+      "topSpeed": "105 كم/س"
+    }
+  },
+  {
+    "id": "dayun-26-max",
+    "name": "Dayun 26 Max",
+    "brand": "Dayun",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 65000,
+    "price": "65,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "مظهر رياضي عصري مع سعر اقتصادي ممتاز ومواصفات متوازنة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "15 حصان",
+      "torque": "14.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "136 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "120 كم/س"
+    }
+  },
+  {
+    "id": "dayun-adv-200",
+    "name": "Dayun ADV 200",
+    "brand": "Dayun",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 65000,
+    "price": "65,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تصميم مغامرات اقتصادي بارتفاع جيد يناسب مختلف الطرق.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "15.5 حصان",
+      "torque": "14.8 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "140 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "120 كم/س"
+    }
+  },
+  {
+    "id": "dayun-40",
+    "name": "Dayun 40",
+    "brand": "Dayun",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 58000,
+    "price": "58,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "فئة دايون الشهيرة بشاسيه قوي وتصميم شبابي مميز.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "14.5 حصان",
+      "torque": "13.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "132 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "118 كم/س"
+    }
+  },
+  {
+    "id": "dayun-dmax-200",
+    "name": "Dayun D-Max",
+    "brand": "Dayun",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 56000,
+    "price": "56,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أداء عملي وسحب ممتاز داخل المدينة بسعر مناسب.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "14 حصان",
+      "torque": "13.2 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "130 كجم",
+      "tank": "13 لتر",
+      "topSpeed": "115 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-3-150",
+    "name": "Haojiang 3",
+    "brand": "Haojiang",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 45000,
+    "price": "45,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "هوجن 3 الكلاسيكي المعروف بقوة التحمل ورخص الصيانة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11.5 حصان",
+      "torque": "10.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "119 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "105 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-3a-150",
+    "name": "Haojiang 3A",
+    "brand": "Haojiang",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 46500,
+    "price": "46,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "إصدار محدث بتفاصيل شكلية أنيقة وأداء يومي مستقر.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11.8 حصان",
+      "torque": "11 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "120 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "108 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-4-150",
+    "name": "Haojiang 4 (150cc)",
+    "brand": "Haojiang",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 44000,
+    "price": "44,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "موتوسيكل عملي محبوب جداً ومناسب للعمل والدراسة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "12 حصان",
+      "torque": "11.2 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "122 كجم",
+      "tank": "12.5 لتر",
+      "topSpeed": "108 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-4-200",
+    "name": "Haojiang 4 (200cc)",
+    "brand": "Haojiang",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 48000,
+    "price": "48,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "عزم أعلى مع نفس الاقتصادية وسهولة الصيانة في كل مكان.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "14 حصان",
+      "torque": "13.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "127 كجم",
+      "tank": "12.5 لتر",
+      "topSpeed": "115 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-f250",
+    "name": "Haojiang F250",
+    "brand": "Haojiang",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 64000,
+    "price": "64,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أفضل قيمة مقابل سعر في فئة الـ250 سي سي بشكل شبابي هجومي.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "250 سي سي",
+      "power": "18 حصان",
+      "torque": "17.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "145 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "135 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-f250-pro",
+    "name": "Haojiang F250 ABS",
+    "brand": "Haojiang",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 68500,
+    "price": "68,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "نسخة محسنة من F250 بإضاءة LED وعداد ديجيتال متطور.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء/زيت",
+      "displacement": "250 سي سي",
+      "power": "18.5 حصان",
+      "torque": "18 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "148 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "135 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-l250",
+    "name": "Haojiang L250",
+    "brand": "Haojiang",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 72000,
+    "price": "72,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "هوجن L250 بمقعد مريح وثبات ممتاز على الطرق السريعة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "250 سي سي",
+      "power": "17.5 حصان",
+      "torque": "17 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "146 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "130 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-h250",
+    "name": "Haojiang H250",
+    "brand": "Haojiang",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 53000,
+    "price": "53,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "سعر منافس جداً لمحرك 250 سي سي مع قطع غيار متوافرة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "250 سي سي",
+      "power": "16.5 حصان",
+      "torque": "16 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "142 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "125 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-vmax-250",
+    "name": "Haojiang Vmax 250",
+    "brand": "Haojiang",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-cruiser-200.jpg",
+    "priceNum": 61000,
+    "price": "61,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "مظهر كروزر مريح بوزن متوازن للقيادة اليومية والرحلات.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "250 سي سي",
+      "power": "17 حصان",
+      "torque": "16.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "145 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "128 كم/س"
+    }
+  },
+  {
+    "id": "haojiang-flamingo",
+    "name": "Haojiang Flamingo",
+    "brand": "Haojiang",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 42500,
+    "price": "42,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "دراجة عملية خفيفة وسهلة التحكم في الزحام.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11 حصان",
+      "torque": "10.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "115 كجم",
+      "tank": "11 لتر",
+      "topSpeed": "100 كم/س"
+    }
+  },
+  {
+    "id": "halawa-alicanto",
+    "name": "Halawa Alicanto",
+    "brand": "Halawa",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 49500,
+    "price": "49,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "حلاوة إليكانتو الشهير بشكله الجذاب وأدائه العملي في الشارع المصري.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "14 حصان",
+      "torque": "13.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "134 كجم",
+      "tank": "13 لتر",
+      "topSpeed": "115 كم/س"
+    }
+  },
+  {
+    "id": "halawa-express-150",
+    "name": "Halawa Express 150",
+    "brand": "Halawa",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 43000,
+    "price": "43,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "مصمم للعمل اليومي الشاق مع استهلاك منخفض جداً للبنزين.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11.5 حصان",
+      "torque": "10.8 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "120 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "105 كم/س"
+    }
+  },
+  {
+    "id": "halawa-taiger-200",
+    "name": "Halawa Taiger 200",
+    "brand": "Halawa",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 54000,
+    "price": "54,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "توازن جميل بين الشكل الرياضي والسعر الاقتصادي.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "14.5 حصان",
+      "torque": "13.8 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "135 كجم",
+      "tank": "13 لتر",
+      "topSpeed": "118 كم/س"
+    }
+  },
+  {
+    "id": "wing-150",
+    "name": "Wing 150",
+    "brand": "Wing",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 40500,
+    "price": "40,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "اختيار اقتصادي جداً للتنقلات اليومية داخل المدن.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11 حصان",
+      "torque": "10.2 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "116 كجم",
+      "tank": "11 لتر",
+      "topSpeed": "100 كم/س"
+    }
+  },
+  {
+    "id": "wing-200",
+    "name": "Wing 200",
+    "brand": "Wing",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 45500,
+    "price": "45,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "سحب أقوى من فئة 150 بنفس السعر الاقتصادي المعقول.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "13.5 حصان",
+      "torque": "13 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "124 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "112 كم/س"
+    }
+  },
+  {
+    "id": "benelli-vlr-150",
+    "name": "Benelli VLR 150",
+    "brand": "Benelli",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 62000,
+    "price": "62,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "لمسة بينيلي الإيطالية في فئة اقتصادية أنيقة وناعمة في القيادة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "12.5 حصان",
+      "torque": "12.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "132 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "115 كم/س"
+    }
+  },
+  {
+    "id": "benelli-vlr-200",
+    "name": "Benelli VLR 200 Sport",
+    "brand": "Benelli",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 65000,
+    "price": "65,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "موتوسيكل شبابي متكامل بأداء ممتاز وسعر في المتناول.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "14.5 حصان",
+      "torque": "14.2 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "136 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "125 كم/س"
+    }
+  },
+  {
+    "id": "benelli-tnt-150",
+    "name": "Benelli TNT 150",
+    "brand": "Benelli",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 58500,
+    "price": "58,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تصميم نيكد عصري وجودة تصنيع ممتازة في الفئة الاقتصادية.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "148 سي سي",
+      "power": "12.1 حصان",
+      "torque": "11.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "121 كجم",
+      "tank": "13.5 لتر",
+      "topSpeed": "115 كم/س"
+    }
+  },
+  {
+    "id": "benelli-tnt-250-eco",
+    "name": "Benelli TNT 250",
+    "brand": "Benelli",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 76000,
+    "price": "76,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "محرك قوي ونشط بتصميم أوروبي جذاب للمبتدئين والمتقدمين.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "249 سي سي",
+      "power": "24.5 حصان",
+      "torque": "21 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "155 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "145 كم/س"
+    }
+  },
+  {
+    "id": "benelli-vlm-200",
+    "name": "Benelli VLM 200",
+    "brand": "Benelli",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 77900,
+    "price": "77,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "قيادة مريحة وثبات ملحوظ على السرعات المتوسطة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "200 سي سي",
+      "power": "14 حصان",
+      "torque": "14 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "140 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "122 كم/س"
+    }
+  },
+  {
+    "id": "keeway-rks-150",
+    "name": "RKS 150",
+    "brand": "Keeway",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 51000,
+    "price": "51,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "دراجة ناعمة واقتصادية للاستخدام اليومي داخل المدينة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "149 سي سي",
+      "power": "11.5 حصان",
+      "torque": "10.8 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "127 كجم",
+      "tank": "16 لتر",
+      "topSpeed": "110 كم/س"
+    }
+  },
+  {
+    "id": "keeway-rke-150",
+    "name": "RKE 150",
+    "brand": "Keeway",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 49000,
+    "price": "49,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تصميم بسيط واقتصاد ممتاز في استهلاك البنزين.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "149 سي سي",
+      "power": "11.3 حصان",
+      "torque": "10.5 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "125 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "108 كم/س"
+    }
+  },
+  {
+    "id": "keeway-superlight-200",
+    "name": "Superlight 200",
+    "brand": "Keeway",
+    "year": "2026",
+    "category": "cruiser",
+    "image": "images/economy-cruiser-200.jpg",
+    "priceNum": 77000,
+    "price": "77,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "كروزر كلاسيكية رائعة بسعر اقتصادي وحضور مميز على الطريق.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "197 سي سي",
+      "power": "13 حصان",
+      "torque": "13.9 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "134 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "115 كم/س"
+    }
+  },
+  {
+    "id": "hawa-r8-150",
+    "name": "Hawa R8",
+    "brand": "Hawa",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 47500,
+    "price": "47,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "شكل شبابي متميز بسعر أقل من 50 ألف جنيه.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "12 حصان",
+      "torque": "11 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "128 كجم",
+      "tank": "13 لتر",
+      "topSpeed": "110 كم/س"
+    }
+  },
+  {
+    "id": "vigorey-150",
+    "name": "Vigorey 150",
+    "brand": "Vigorey",
+    "year": "2026",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 45000,
+    "price": "45,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "اقتصادي وعملي للمشاوير اليومية مع صيانة سهلة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11.5 حصان",
+      "torque": "10.8 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "119 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "105 كم/س"
+    }
+  },
+  {
+    "id": "wuyang-150",
+    "name": "Wuyang 150",
+    "brand": "Wuyang",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 41500,
+    "price": "41,500 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "موتوسيكل يومي اقتصادي يجمع البساطة والاعتمادية.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11 حصان",
+      "torque": "10.2 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "117 كجم",
+      "tank": "11.5 لتر",
+      "topSpeed": "100 كم/س"
+    }
+  },
+  {
+    "id": "haoji-ka-150",
+    "name": "Haoji KA 150",
+    "brand": "Haoji",
+    "year": "2025",
+    "category": "economy",
+    "image": "images/economy-commuter.jpg",
+    "priceNum": 42000,
+    "price": "42,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "خيار عملي وموفر للوقود للرحلات اليومية.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11 حصان",
+      "torque": "10.4 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "118 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "102 كم/س"
+    }
+  },
+  {
+    "id": "hawa-marino-classic",
+    "name": "Marino Classic 150",
+    "brand": "Hawa",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 49000,
+    "price": "49,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "سكوتر كلاسيكي اقتصادي جداً للتنقل السلس في الزحام.",
+    "specs": {
+      "engine": "1 سلندر أوتوماتيك",
+      "displacement": "150 سي سي",
+      "power": "8.5 حصان",
+      "torque": "9 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "105 كجم",
+      "tank": "5.5 لتر",
+      "topSpeed": "90 كم/س"
+    }
+  },
+  {
+    "id": "hawa-marino-sport",
+    "name": "Marino Sport 150",
+    "brand": "Hawa",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 52000,
+    "price": "52,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "سكوتر عملي بلمسة رياضية وسعر في الفئة الاقتصادية.",
+    "specs": {
+      "engine": "1 سلندر أوتوماتيك",
+      "displacement": "150 سي سي",
+      "power": "9 حصان",
+      "torque": "9.5 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "108 كجم",
+      "tank": "6 لتر",
+      "topSpeed": "92 كم/س"
+    }
+  },
+  {
+    "id": "hawa-xmax-150",
+    "name": "X-Max 150",
+    "brand": "Hawa",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 56000,
+    "price": "56,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "مقعد مريح وتصميم انسيابي بسعر اقتصادي جذاب.",
+    "specs": {
+      "engine": "1 سلندر أوتوماتيك",
+      "displacement": "150 سي سي",
+      "power": "9.5 حصان",
+      "torque": "10 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "112 كجم",
+      "tank": "6.5 لتر",
+      "topSpeed": "95 كم/س"
+    }
+  },
+  {
+    "id": "sym-orbit-2-150",
+    "name": "Orbit 2 150",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 59900,
+    "price": "59,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أرخص سكوتر اعتمادي من SYM، مثالي للمدينة والمشاوير اليومية.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "10.2 حصان",
+      "torque": "10.5 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "114 كجم",
+      "tank": "5.7 لتر",
+      "topSpeed": "95 كم/س"
+    }
+  },
+  {
+    "id": "sym-fiddle-2-150",
+    "name": "Fiddle 2 150",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 64700,
+    "price": "64,700 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تصميم كلاسيكي أوروبي أنيق مع راحة ممتازة داخل المدينة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "10.3 حصان",
+      "torque": "10.7 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "116 كجم",
+      "tank": "6.5 لتر",
+      "topSpeed": "98 كم/س"
+    }
+  },
+  {
+    "id": "sym-jet-4-150",
+    "name": "Jet 4 150",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 68900,
+    "price": "68,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "سكوتر رياضي خفيف وحاد التوجيه مناسب للشباب.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "10.5 حصان",
+      "torque": "11 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "118 كجم",
+      "tank": "5.5 لتر",
+      "topSpeed": "100 كم/س"
+    }
+  },
+  {
+    "id": "sym-symphony-sr-150",
+    "name": "Symphony SR 150",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 79900,
+    "price": "79,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "عجلات كبيرة لثبات أفضل على المطبات والطرق غير المستوية.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11 حصان",
+      "torque": "11.2 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "121 كجم",
+      "tank": "6 لتر",
+      "topSpeed": "102 كم/س"
+    }
+  },
+  {
+    "id": "sym-symphony-sr-200",
+    "name": "Symphony SR 200",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 84900,
+    "price": "84,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أداء أقوى وراحة أعلى في التنقلات اليومية والطرق السريعة.",
+    "specs": {
+      "engine": "1 سلندر حقن إلكتروني",
+      "displacement": "169 سي سي",
+      "power": "12.5 حصان",
+      "torque": "12.8 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "123 كجم",
+      "tank": "6.5 لتر",
+      "topSpeed": "110 كم/س"
+    }
+  },
+  {
+    "id": "sym-symphony-st-200",
+    "name": "Symphony ST 200",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 83900,
+    "price": "83,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "مساحة تخزين ممتازة وتصميم أنيق للقيادة اليومية المريحة.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "169 سي سي",
+      "power": "12.5 حصان",
+      "torque": "12.6 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "125 كجم",
+      "tank": "7.5 لتر",
+      "topSpeed": "110 كم/س"
+    }
+  },
+  {
+    "id": "sym-fiddle-3-150",
+    "name": "Fiddle 3 150",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 85400,
+    "price": "85,400 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "لمسات كلاسيكية فاخرة مع اعتمادية عالية جداً.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11.5 حصان",
+      "torque": "11.5 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "120 كجم",
+      "tank": "6.5 لتر",
+      "topSpeed": "105 كم/س"
+    }
+  },
+  {
+    "id": "sym-fiddle-4-200",
+    "name": "Fiddle 4 200",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 89900,
+    "price": "89,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أحدث أجيال Fiddle بمحرك أقوى وأنظمة أمان متطورة.",
+    "specs": {
+      "engine": "1 سلندر حقن إلكتروني",
+      "displacement": "169 سي سي",
+      "power": "12.5 حصان",
+      "torque": "12.8 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "124 كجم",
+      "tank": "6.2 لتر",
+      "topSpeed": "112 كم/س"
+    }
+  },
+  {
+    "id": "sym-jet-14-150",
+    "name": "Jet 14 150",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 101900,
+    "price": "101,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "سكوتر عملي متكامل بإضاءة LED قوية وشكل عصري مميز.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "150 سي سي",
+      "power": "11.8 حصان",
+      "torque": "11.9 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "128 كجم",
+      "tank": "7.5 لتر",
+      "topSpeed": "108 كم/س"
+    }
+  },
+  {
+    "id": "sym-jet-14-200",
+    "name": "Jet 14 200 Injection",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 122000,
+    "price": "122,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "حقن إلكتروني اقتصادي وعزم رائع للطرق السريعة.",
+    "specs": {
+      "engine": "1 سلندر حقن إلكتروني",
+      "displacement": "169 سي سي",
+      "power": "12.8 حصان",
+      "torque": "13.2 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "130 كجم",
+      "tank": "7.5 لتر",
+      "topSpeed": "115 كم/س"
+    }
+  },
+  {
+    "id": "sym-cruisym-300",
+    "name": "Cruisym 300",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 274900,
+    "price": "274,900 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "ماكسي سكوتر مريح للسفر والرحلات الطويلة بثبات فائق.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "278 سي سي",
+      "power": "26 حصان",
+      "torque": "26.2 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "194 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "138 كم/س"
+    }
+  },
+  {
+    "id": "kymco-xciting-vs400",
+    "name": "Xciting VS 400",
+    "brand": "Kymco",
+    "year": "2025",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 400000,
+    "price": "400,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "فخامة وقوة في عالم الماكسي سكوتر للسفر اليومي والممتع.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "399 سي سي",
+      "power": "33.5 حصان",
+      "torque": "37.5 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "213 كجم",
+      "tank": "12.5 لتر",
+      "topSpeed": "150 كم/س"
+    }
+  },
+  {
+    "id": "yamaha-tmax-560",
+    "name": "TMAX 560 Tech MAX",
+    "brand": "Yamaha",
+    "year": "2026",
+    "category": "scooter",
+    "image": "images/scooter-urban.jpg",
+    "priceNum": 720000,
+    "price": "720,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أيقونة الماكسي سكوتر الرياضية بتجهيزات فاخرة متكاملة.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "562 سي سي",
+      "power": "47 حصان",
+      "torque": "55.7 نيوتن.متر",
+      "gearbox": "CVT أوتوماتيك",
+      "weight": "218 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "175 كم/س"
+    }
+  },
+  {
+    "id": "tvs-apache-rtr-160",
+    "name": "Apache RTR 160",
+    "brand": "TVS",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 69990,
+    "price": "69,990 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أباتشي الهندية الشهيرة باستجابة سريعة وتصميم رياضي مريح.",
+    "specs": {
+      "engine": "1 سلندر تبريد هواء",
+      "displacement": "160 سي سي",
+      "power": "15.8 حصان",
+      "torque": "13.8 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "138 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "118 كم/س"
+    }
+  },
+  {
+    "id": "tvs-apache-rtr-200",
+    "name": "Apache RTR 200 4V",
+    "brand": "TVS",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 96100,
+    "price": "96,100 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تحكم ممتاز وفرامل ABS وأنماط قيادة في فئة سعرية رائعة.",
+    "specs": {
+      "engine": "1 سلندر تبريد زيت",
+      "displacement": "198 سي سي",
+      "power": "20.5 حصان",
+      "torque": "17.2 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "152 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "128 كم/س"
+    }
+  },
+  {
+    "id": "sym-nhx-200",
+    "name": "NHX 200 ABS",
+    "brand": "SYM",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 114700,
+    "price": "114,700 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "نيكد عملية ومجهزة بفرامل ABS وتبريد سائل للثبات والأمان.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "183 سي سي",
+      "power": "18 حصان",
+      "torque": "15.7 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "146 كجم",
+      "tank": "11 لتر",
+      "topSpeed": "125 كم/س"
+    }
+  },
+  {
+    "id": "bajaj-pulsar-n160",
+    "name": "Pulsar N160",
+    "brand": "Bajaj",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 92000,
+    "price": "92,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تصميم حاد وأداء متوازن بين الاقتصادية ومتعة القيادة.",
+    "specs": {
+      "engine": "1 سلندر تبريد زيت",
+      "displacement": "165 سي سي",
+      "power": "15.8 حصان",
+      "torque": "14.6 نيوتن.متر",
+      "gearbox": "5 سرعات",
+      "weight": "154 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "120 كم/س"
+    }
+  },
+  {
+    "id": "bajaj-pulsar-ns200",
+    "name": "Pulsar NS200",
+    "brand": "Bajaj",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 118000,
+    "price": "118,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "واحدة من أقوى الدراجات الشبابية الاقتصادية بتبريد سائل.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "200 سي سي",
+      "power": "24 حصان",
+      "torque": "18.7 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "158 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "136 كم/س"
+    }
+  },
+  {
+    "id": "cfmoto-250nk",
+    "name": "250NK",
+    "brand": "CFMoto",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 145000,
+    "price": "145,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "شاشة TFT وتصميم أوروبي جريء بسعر منافس جداً.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "249 سي سي",
+      "power": "27.5 حصان",
+      "torque": "22 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "151 كجم",
+      "tank": "12.5 لتر",
+      "topSpeed": "142 كم/س"
+    }
+  },
+  {
+    "id": "cfmoto-300sr",
+    "name": "300SR",
+    "brand": "CFMoto",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/kawasaki-zx10r.jpg",
+    "priceNum": 185000,
+    "price": "185,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "بداية ممتازة لعالم السبورت بتصميم انسيابي ووزن خفيف.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "292 سي سي",
+      "power": "29 حصان",
+      "torque": "25.3 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "165 كجم",
+      "tank": "12 لتر",
+      "topSpeed": "155 كم/س"
+    }
+  },
+  {
+    "id": "cfmoto-450sr",
+    "name": "450SR",
+    "brand": "CFMoto",
+    "year": "2026",
+    "category": "sport",
+    "image": "images/yamaha-r1.jpg",
+    "priceNum": 295000,
+    "price": "295,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "صوت 2 سلندر رياضي ومواصفات سباق في فئة متوسطة مذهلة.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "449 سي سي",
+      "power": "50 حصان",
+      "torque": "39 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "168 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "190 كم/س"
+    }
+  },
+  {
+    "id": "zontes-350r",
+    "name": "350R",
+    "brand": "Zontes",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 220000,
+    "price": "220,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تجهيزات إلكترونية عالية وتشغيل بدون مفتاح بتصميم مستقبلي.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "348 سي سي",
+      "power": "39 حصان",
+      "torque": "32.8 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "178 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "160 كم/س"
+    }
+  },
+  {
+    "id": "benelli-trk-502",
+    "name": "TRK 502X",
+    "brand": "Benelli",
+    "year": "2025",
+    "category": "adventure",
+    "image": "images/bmw-r1250gs.jpg",
+    "priceNum": 315000,
+    "price": "315,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أدفنشر اقتصادية للرحلات الطويلة داخل وخارج مصر.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "500 سي سي",
+      "power": "47 حصان",
+      "torque": "46 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "235 كجم",
+      "tank": "20 لتر",
+      "topSpeed": "165 كم/س"
+    }
+  },
+  {
+    "id": "ktm-duke-200",
+    "name": "Duke 200",
+    "brand": "KTM",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 165000,
+    "price": "165,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "رشاقة فائقة وأداء رياضي ممتع في شوارع المدينة.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "199 سي سي",
+      "power": "25 حصان",
+      "torque": "19.5 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "159 كجم",
+      "tank": "13.4 لتر",
+      "topSpeed": "142 كم/س"
+    }
+  },
+  {
+    "id": "ktm-duke-390",
+    "name": "Duke 390",
+    "brand": "KTM",
+    "year": "2026",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 290000,
+    "price": "290,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "صاروخ الشوارع النمساوي بوزن خفيف وتسارع حاد جداً.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "398 سي سي",
+      "power": "44 حصان",
+      "torque": "39 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "165 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "170 كم/س"
+    }
+  },
+  {
+    "id": "ktm-rc-390",
+    "name": "RC 390",
+    "brand": "KTM",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/kawasaki-zx10r.jpg",
+    "priceNum": 310000,
+    "price": "310,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "موتوسيكل رياضي رشيق بوضعية جلوس سباقية دقيقة.",
+    "specs": {
+      "engine": "1 سلندر تبريد سائل",
+      "displacement": "373 سي سي",
+      "power": "43 حصان",
+      "torque": "37 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "172 كجم",
+      "tank": "13.7 لتر",
+      "topSpeed": "175 كم/س"
+    }
+  },
+  {
+    "id": "kawasaki-ninja-400",
+    "name": "Ninja 400",
+    "brand": "Kawasaki",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/kawasaki-zx10r.jpg",
+    "priceNum": 340000,
+    "price": "340,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "التوازن المثالي للمبتدئين والمحترفين في فئة السبورت.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "399 سي سي",
+      "power": "45 حصان",
+      "torque": "37 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "168 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "185 كم/س"
+    }
+  },
+  {
+    "id": "kawasaki-ninja-650",
+    "name": "Ninja 650",
+    "brand": "Kawasaki",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/kawasaki-zx10r.jpg",
+    "priceNum": 460000,
+    "price": "460,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "مريحة للقيادة اليومية مع تسارع قوي وثابت.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "649 سي سي",
+      "power": "67 حصان",
+      "torque": "64 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "193 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "210 كم/س"
+    }
+  },
+  {
+    "id": "yamaha-mt-03",
+    "name": "MT-03",
+    "brand": "Yamaha",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 295000,
+    "price": "295,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أسلوب ياماها الجريء بمحرك سلس جداً وسهولة قيادة عالية.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "321 سي سي",
+      "power": "42 حصان",
+      "torque": "29.5 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "169 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "170 كم/س"
+    }
+  },
+  {
+    "id": "yamaha-yzf-r3",
+    "name": "YZF-R3",
+    "brand": "Yamaha",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/yamaha-r1.jpg",
+    "priceNum": 315000,
+    "price": "315,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "بوابة مثالية لعائلة ياماها R الرياضية العريقة.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "321 سي سي",
+      "power": "42 حصان",
+      "torque": "29.5 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "169 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "180 كم/س"
+    }
+  },
+  {
+    "id": "yamaha-mt-07",
+    "name": "MT-07",
+    "brand": "Yamaha",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 470000,
+    "price": "470,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "عزم قوي ووزن خفيف يجعل كل رحلة مليئة بالمتعة.",
+    "specs": {
+      "engine": "2 سلندر CP2",
+      "displacement": "689 سي سي",
+      "power": "73 حصان",
+      "torque": "67 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "184 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "215 كم/س"
+    }
+  },
+  {
+    "id": "honda-cb500f",
+    "name": "CB500F",
+    "brand": "Honda",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/economy-naked-200.jpg",
+    "priceNum": 360000,
+    "price": "360,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "اعتمادية هوندا الأسطورية واقتصاد ممتاز في استهلاك الوقود.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "471 سي سي",
+      "power": "47 حصان",
+      "torque": "43 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "189 كجم",
+      "tank": "17.1 لتر",
+      "topSpeed": "180 كم/س"
+    }
+  },
+  {
+    "id": "honda-cbr500r",
+    "name": "CBR500R",
+    "brand": "Honda",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/bmw-s1000rr.jpg",
+    "priceNum": 390000,
+    "price": "390,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "شكل سبورت راقي مع سلاسة فائقة في الاستخدام اليومي.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "471 سي سي",
+      "power": "47 حصان",
+      "torque": "43 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "192 كجم",
+      "tank": "17.1 لتر",
+      "topSpeed": "185 كم/س"
+    }
+  },
+  {
+    "id": "honda-cb650r",
+    "name": "CB650R",
+    "brand": "Honda",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 530000,
+    "price": "530,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تصميم نيو سبورت كافيه مع طرب الـ4 سلندر الياباني.",
+    "specs": {
+      "engine": "4 سلندر تبريد سائل",
+      "displacement": "649 سي سي",
+      "power": "94 حصان",
+      "torque": "63 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "205 كجم",
+      "tank": "15.4 لتر",
+      "topSpeed": "225 كم/س"
+    }
+  },
+  {
+    "id": "suzuki-vstrom-650",
+    "name": "V-Strom 650XT",
+    "brand": "Suzuki",
+    "year": "2025",
+    "category": "adventure",
+    "image": "images/bmw-r1250gs.jpg",
+    "priceNum": 490000,
+    "price": "490,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "مغامر اعتمادي لا يتوقف على الطرق الأسفلتية والصحراوية.",
+    "specs": {
+      "engine": "V-Twin 2 سلندر",
+      "displacement": "645 سي سي",
+      "power": "70 حصان",
+      "torque": "62 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "216 كجم",
+      "tank": "20 لتر",
+      "topSpeed": "195 كم/س"
+    }
+  },
+  {
+    "id": "kawasaki-z650",
+    "name": "Z650",
+    "brand": "Kawasaki",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 420000,
+    "price": "420,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "تحكم رائع ووزن متوازن للقيادة اليومية السريعة.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "649 سي سي",
+      "power": "67 حصان",
+      "torque": "64 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "188 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "205 كم/س"
+    }
+  },
+  {
+    "id": "aprilia-rs660",
+    "name": "RS 660",
+    "brand": "Aprilia",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/hero-panigale-v4s.jpg",
+    "priceNum": 580000,
+    "price": "580,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "هندسة إيطالية خفيفة بإلكترونيات متقدمة في فئة متوسطة مثيرة.",
+    "specs": {
+      "engine": "2 سلندر تبريد سائل",
+      "displacement": "659 سي سي",
+      "power": "100 حصان",
+      "torque": "67 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "183 كجم",
+      "tank": "15 لتر",
+      "topSpeed": "230 كم/س"
+    }
+  },
+  {
+    "id": "ducati-panigale-v4s",
+    "name": "Panigale V4 S",
+    "brand": "Ducati",
+    "year": "2026",
+    "category": "sport",
+    "image": "images/hero-panigale-v4s.jpg",
+    "priceNum": 1550000,
+    "price": "1,550,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "قمة الهندسة الإيطالية لمحبي الأداء الفائق بنظام تعليق إلكتروني Öhlins.",
+    "specs": {
+      "engine": "90° V4 Desmosedici",
+      "displacement": "1103 سي سي",
+      "power": "216 حصان",
+      "torque": "120.9 نيوتن.متر",
+      "gearbox": "6 سرعات + DQS",
+      "weight": "187 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "+300 كم/س"
+    }
+  },
+  {
+    "id": "ducati-panigale-v2",
+    "name": "Panigale V2",
+    "brand": "Ducati",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/hero-panigale-v4s.jpg",
+    "priceNum": 1100000,
+    "price": "1,100,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أناقة دوكاتي الفاخرة في حجم متوازن وتحكم فائق.",
+    "specs": {
+      "engine": "Superquadro V2",
+      "displacement": "955 سي سي",
+      "power": "155 حصان",
+      "torque": "104 نيوتن.متر",
+      "gearbox": "6 سرعات + DQS",
+      "weight": "200 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "270 كم/س"
+    }
+  },
+  {
+    "id": "ducati-streetfighter-v4",
+    "name": "Streetfighter V4",
+    "brand": "Ducati",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 1350000,
+    "price": "1,350,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "قوة السوبر بايك في قالب نيكد هجومي ومريح للمدينة والطرق السريعة.",
+    "specs": {
+      "engine": "90° V4 Desmosedici",
+      "displacement": "1103 سي سي",
+      "power": "208 حصان",
+      "torque": "123 نيوتن.متر",
+      "gearbox": "6 سرعات + DQS",
+      "weight": "197 كجم",
+      "tank": "16 لتر",
+      "topSpeed": "285 كم/س"
+    }
+  },
+  {
+    "id": "ducati-monster",
+    "name": "Monster 937",
+    "brand": "Ducati",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 790000,
+    "price": "790,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "خفيفة، رشيقة، ومليئة بشخصية دوكاتي الإيطالية الجريئة.",
+    "specs": {
+      "engine": "Testastretta V2",
+      "displacement": "937 سي سي",
+      "power": "111 حصان",
+      "torque": "93 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "188 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "235 كم/س"
+    }
+  },
+  {
+    "id": "ducati-multistrada-v4",
+    "name": "Multistrada V4 S",
+    "brand": "Ducati",
+    "year": "2026",
+    "category": "adventure",
+    "image": "images/bmw-r1250gs.jpg",
+    "priceNum": 1620000,
+    "price": "1,620,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "فخامة السفر والسرعة في دراجة واحدة برادار أمامي وخلفي.",
+    "specs": {
+      "engine": "V4 Granturismo",
+      "displacement": "1158 سي سي",
+      "power": "170 حصان",
+      "torque": "125 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "243 كجم",
+      "tank": "22 لتر",
+      "topSpeed": "260 كم/س"
+    }
+  },
+  {
+    "id": "bmw-s1000rr",
+    "name": "S 1000 RR",
+    "brand": "BMW",
+    "year": "2026",
+    "category": "sport",
+    "image": "images/bmw-s1000rr.jpg",
+    "priceNum": 1650000,
+    "price": "1,650,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "سوبر بايك ألمانية بتقنية ShiftCam وأنظمة ثبات متطورة.",
+    "specs": {
+      "engine": "4 سلندر خطي تبريد سائل",
+      "displacement": "999 سي سي",
+      "power": "210 حصان",
+      "torque": "113 نيوتن.متر",
+      "gearbox": "6 سرعات + Shift Assist",
+      "weight": "198 كجم",
+      "tank": "16.5 لتر",
+      "topSpeed": "303 كم/س"
+    }
+  },
+  {
+    "id": "bmw-m1000rr",
+    "name": "M 1000 RR",
+    "brand": "BMW",
+    "year": "2026",
+    "category": "sport",
+    "image": "images/bmw-s1000rr.jpg",
+    "priceNum": 1950000,
+    "price": "1,950,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "الإصدار الحصري من قسم M الرياضي بأجنحة كاربون فايبر.",
+    "specs": {
+      "engine": "4 سلندر خطي ShiftCam",
+      "displacement": "999 سي سي",
+      "power": "212 حصان",
+      "torque": "113 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "192 كجم",
+      "tank": "16.5 لتر",
+      "topSpeed": "314 كم/س"
+    }
+  },
+  {
+    "id": "bmw-r1250gs",
+    "name": "R 1250 GS Adventure",
+    "brand": "BMW",
+    "year": "2025",
+    "category": "adventure",
+    "image": "images/bmw-r1250gs.jpg",
+    "priceNum": 1480000,
+    "price": "1,480,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "ملك الرحلات الطويلة والمغامرات بتجهيزات الحماية والشنط.",
+    "specs": {
+      "engine": "Boxer 2 سلندر ShiftCam",
+      "displacement": "1254 سي سي",
+      "power": "134 حصان",
+      "torque": "143 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "268 كجم",
+      "tank": "30 لتر",
+      "topSpeed": "200 كم/س"
+    }
+  },
+  {
+    "id": "bmw-r1300gs",
+    "name": "R 1300 GS",
+    "brand": "BMW",
+    "year": "2026",
+    "category": "adventure",
+    "image": "images/bmw-r1250gs.jpg",
+    "priceNum": 1720000,
+    "price": "1,720,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "الجيل الأحدث والأخف من أسطورة GS بتصميم عصري فريد.",
+    "specs": {
+      "engine": "Boxer 2 سلندر",
+      "displacement": "1300 سي سي",
+      "power": "145 حصان",
+      "torque": "149 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "237 كجم",
+      "tank": "19 لتر",
+      "topSpeed": "225 كم/س"
+    }
+  },
+  {
+    "id": "bmw-f900r",
+    "name": "F 900 R",
+    "brand": "BMW",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 760000,
+    "price": "760,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "دراجة ألمانية أنيقة ومثالية للاستخدام اليومي السريع.",
+    "specs": {
+      "engine": "2 سلندر خطي",
+      "displacement": "895 سي سي",
+      "power": "105 حصان",
+      "torque": "92 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "211 كجم",
+      "tank": "13 لتر",
+      "topSpeed": "220 كم/س"
+    }
+  },
+  {
+    "id": "yamaha-yzf-r1",
+    "name": "YZF-R1",
+    "brand": "Yamaha",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/yamaha-r1.jpg",
+    "priceNum": 980000,
+    "price": "980,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أسطورة يابانية بمحرك Crossplane مستوحى من MotoGP.",
+    "specs": {
+      "engine": "4 سلندر Crossplane",
+      "displacement": "998 سي سي",
+      "power": "200 حصان",
+      "torque": "112.4 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "201 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "299 كم/س"
+    }
+  },
+  {
+    "id": "yamaha-mt-09",
+    "name": "MT-09",
+    "brand": "Yamaha",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 690000,
+    "price": "690,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "محرك 3 سلندر ساحر وعزم فوري يجعلها نجمة فئتها.",
+    "specs": {
+      "engine": "3 سلندر CP3",
+      "displacement": "890 سي سي",
+      "power": "119 حصان",
+      "torque": "93 نيوتن.متر",
+      "gearbox": "6 سرعات + QSS",
+      "weight": "193 كجم",
+      "tank": "14 لتر",
+      "topSpeed": "235 كم/س"
+    }
+  },
+  {
+    "id": "yamaha-mt-10",
+    "name": "MT-10",
+    "brand": "Yamaha",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 940000,
+    "price": "940,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "قلب الـR1 داخل هيكل نيكد هجومي ومريح.",
+    "specs": {
+      "engine": "4 سلندر Crossplane",
+      "displacement": "998 سي سي",
+      "power": "164 حصان",
+      "torque": "112 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "212 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "265 كم/س"
+    }
+  },
+  {
+    "id": "kawasaki-zx10r",
+    "name": "Ninja ZX-10R",
+    "brand": "Kawasaki",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/kawasaki-zx10r.jpg",
+    "priceNum": 950000,
+    "price": "950,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "بطلة سباقات السوبر بايك بتصميم انسيابي حاد وأنظمة ثبات.",
+    "specs": {
+      "engine": "4 سلندر خطي تبريد سائل",
+      "displacement": "998 سي سي",
+      "power": "193 حصان",
+      "torque": "112 نيوتن.متر",
+      "gearbox": "6 سرعات + Quickshifter",
+      "weight": "207 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "299 كم/س"
+    }
+  },
+  {
+    "id": "kawasaki-z900",
+    "name": "Z900",
+    "brand": "Kawasaki",
+    "year": "2025",
+    "category": "naked",
+    "image": "images/ducati-streetfighter-v4.jpg",
+    "priceNum": 640000,
+    "price": "640,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أفضل صوت وسلاسة 4 سلندر في فئة النيكد المتوسطة العليا.",
+    "specs": {
+      "engine": "4 سلندر خطي تبريد سائل",
+      "displacement": "948 سي سي",
+      "power": "125 حصان",
+      "torque": "98.6 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "212 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "245 كم/س"
+    }
+  },
+  {
+    "id": "kawasaki-zx6r",
+    "name": "Ninja ZX-6R",
+    "brand": "Kawasaki",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/kawasaki-zx10r.jpg",
+    "priceNum": 720000,
+    "price": "720,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "ملكة فئة الـ600 سي سي بتسارع حاد واستجابة مثالية.",
+    "specs": {
+      "engine": "4 سلندر خطي",
+      "displacement": "636 سي سي",
+      "power": "124 حصان",
+      "torque": "69 نيوتن.متر",
+      "gearbox": "6 سرعات + KQS",
+      "weight": "198 كجم",
+      "tank": "17 لتر",
+      "topSpeed": "265 كم/س"
+    }
+  },
+  {
+    "id": "suzuki-gsxr1000r",
+    "name": "GSX-R1000R",
+    "brand": "Suzuki",
+    "year": "2025",
+    "category": "sport",
+    "image": "images/bmw-s1000rr.jpg",
+    "priceNum": 960000,
+    "price": "960,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "اعتمادية سوزوكي وأداء خارق على الخطوط المستقيمة والمنعطفات.",
+    "specs": {
+      "engine": "4 سلندر خطي تبريد سائل",
+      "displacement": "1000 سي سي",
+      "power": "202 حصان",
+      "torque": "117.6 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "203 كجم",
+      "tank": "16 لتر",
+      "topSpeed": "299 كم/س"
+    }
+  },
+  {
+    "id": "suzuki-hayabusa",
+    "name": "Hayabusa 1340",
+    "brand": "Suzuki",
+    "year": "2026",
+    "category": "sport",
+    "image": "images/hero-panigale-v4s.jpg",
+    "priceNum": 1250000,
+    "price": "1,250,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "أسطورة السرعة والثبات على الطرق السريعة بتصميم أيقوني.",
+    "specs": {
+      "engine": "4 سلندر خطي تبريد سائل",
+      "displacement": "1340 سي سي",
+      "power": "190 حصان",
+      "torque": "150 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "264 كجم",
+      "tank": "20 لتر",
+      "topSpeed": "299 كم/س"
+    }
+  },
+  {
+    "id": "harley-sportster-s",
+    "name": "Sportster S",
+    "brand": "Harley-Davidson",
+    "year": "2025",
+    "category": "cruiser",
+    "image": "images/harley-sportster-s.jpg",
+    "priceNum": 1050000,
+    "price": "1,050,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "كروزر عصرية بعضلات قوية وصوت عميق وإطارات عريضة.",
+    "specs": {
+      "engine": "V-Twin Revolution Max",
+      "displacement": "1252 سي سي",
+      "power": "121 حصان",
+      "torque": "125 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "228 كجم",
+      "tank": "11.8 لتر",
+      "topSpeed": "194 كم/س"
+    }
+  },
+  {
+    "id": "harley-fat-bob",
+    "name": "Fat Bob 114",
+    "brand": "Harley-Davidson",
+    "year": "2025",
+    "category": "cruiser",
+    "image": "images/harley-sportster-s.jpg",
+    "priceNum": 1380000,
+    "price": "1,380,000 ج.م",
+    "priceNote": "سعر استرشادي",
+    "shortDesc": "هيبة هارلي الكلاسيكية بمحرك ضخم وعزم استثنائي على الطريق.",
+    "specs": {
+      "engine": "Milwaukee-Eight 114",
+      "displacement": "1868 سي سي",
+      "power": "93 حصان",
+      "torque": "155 نيوتن.متر",
+      "gearbox": "6 سرعات",
+      "weight": "306 كجم",
+      "tank": "13.6 لتر",
+      "topSpeed": "185 كم/س"
+    }
+  }
 ];
 
 // مراجع العناصر
 const bikesGrid = document.getElementById("bikesGrid");
 const emptyState = document.getElementById("emptyState");
+const resultsCount = document.getElementById("resultsCount");
+const loadMoreWrap = document.getElementById("loadMoreWrap");
+const loadMoreBtn = document.getElementById("loadMoreBtn");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const searchInput = document.getElementById("searchInput");
+const priceFilter = document.getElementById("priceFilter");
+const sortSelect = document.getElementById("sortSelect");
 const bikeModal = document.getElementById("bikeModal");
 const modalContent = document.getElementById("modalContent");
 const modalCloseBtn = document.getElementById("modalCloseBtn");
@@ -182,43 +2242,74 @@ const yearSpan = document.getElementById("currentYear");
 
 let activeFilter = "all";
 let searchTerm = "";
+let activePriceRange = "all";
+let activeSort = "default";
+let visibleCount = PAGE_SIZE;
 
-// تحديث سنة حقوق النشر
 if (yearSpan) {
   yearSpan.textContent = new Date().getFullYear();
 }
 
-// توليد رابط واتساب جاهز لكل دراجة
 function createWhatsAppUrl(bikeName) {
   const message = `مرحباً معرض المصطفى، أريد الاستفسار عن ${bikeName} والسعر النهائي وحالة التوافر.`;
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
-// عرض البطاقات حسب الفلتر والبحث
-function renderBikes() {
-  const list = MOTORCYCLES.filter((bike) => !bike.spotlightOnly);
-  const filtered = list.filter((bike) => {
+function matchesPriceRange(price, range) {
+  if (range === "all") return true;
+  if (range === "under-60") return price <= 60000;
+  if (range === "60-100") return price > 60000 && price <= 100000;
+  if (range === "100-350") return price > 100000 && price <= 350000;
+  if (range === "over-350") return price > 350000;
+  return true;
+}
+
+function getFilteredBikes() {
+  const query = searchTerm.trim().toLowerCase();
+  const filtered = MOTORCYCLES.filter((bike) => {
     const matchesCategory = activeFilter === "all" || bike.category === activeFilter;
-    const query = searchTerm.trim().toLowerCase();
+    const matchesPrice = matchesPriceRange(bike.priceNum, activePriceRange);
+    const catLabel = CATEGORY_LABELS[bike.category] || "";
     const matchesSearch =
       !query ||
       bike.name.toLowerCase().includes(query) ||
       bike.brand.toLowerCase().includes(query) ||
       bike.year.includes(query) ||
-      CATEGORY_LABELS[bike.category].includes(query);
-    return matchesCategory && matchesSearch;
+      catLabel.includes(query) ||
+      bike.shortDesc.includes(query);
+    return matchesCategory && matchesPrice && matchesSearch;
   });
+
+  if (activeSort === "price-asc") {
+    return [...filtered].sort((a, b) => a.priceNum - b.priceNum);
+  }
+  if (activeSort === "price-desc") {
+    return [...filtered].sort((a, b) => b.priceNum - a.priceNum);
+  }
+  return filtered;
+}
+
+function renderBikes() {
+  const filtered = getFilteredBikes();
+  const slice = filtered.slice(0, visibleCount);
 
   bikesGrid.innerHTML = "";
 
+  if (resultsCount) {
+    resultsCount.textContent = filtered.length === 0
+      ? "لا توجد نتائج"
+      : `عرض ${slice.length} من أصل ${filtered.length} موتوسيكل`;
+  }
+
   if (filtered.length === 0) {
     emptyState.hidden = false;
+    if (loadMoreWrap) loadMoreWrap.hidden = true;
     return;
   }
 
   emptyState.hidden = true;
 
-  filtered.forEach((bike) => {
+  slice.forEach((bike) => {
     const card = document.createElement("article");
     card.className = "bike-card";
     card.innerHTML = `
@@ -264,9 +2355,16 @@ function renderBikes() {
   bikesGrid.querySelectorAll("[data-bike-id]").forEach((btn) => {
     btn.addEventListener("click", () => openBikeModal(btn.dataset.bikeId));
   });
+
+  if (loadMoreWrap && loadMoreBtn) {
+    const remaining = filtered.length - slice.length;
+    loadMoreWrap.hidden = remaining <= 0;
+    if (remaining > 0) {
+      loadMoreBtn.textContent = `عرض المزيد (${remaining} متبقي)`;
+    }
+  }
 }
 
-// فتح نافذة التفاصيل الكاملة
 function openBikeModal(bikeId) {
   const bike = MOTORCYCLES.find((item) => item.id === bikeId);
   if (!bike) return;
@@ -310,7 +2408,6 @@ function closeBikeModal() {
   document.body.style.overflow = "";
 }
 
-// أحداث النافذة المنبثقة
 modalCloseBtn.addEventListener("click", closeBikeModal);
 bikeModal.addEventListener("click", (e) => {
   if (e.target === bikeModal) closeBikeModal();
@@ -323,7 +2420,7 @@ if (heroSpotlightBtn) {
   heroSpotlightBtn.addEventListener("click", () => openBikeModal("ducati-panigale-v4s"));
 }
 
-// أحداث الفلترة والبحث
+// أحداث الفلترة والبحث والترتيب
 filterButtons.forEach((btn) => {
   btn.addEventListener("click", () => {
     filterButtons.forEach((b) => {
@@ -333,14 +2430,39 @@ filterButtons.forEach((btn) => {
     btn.classList.add("active");
     btn.setAttribute("aria-selected", "true");
     activeFilter = btn.dataset.filter;
+    visibleCount = PAGE_SIZE;
     renderBikes();
   });
 });
 
 searchInput.addEventListener("input", (e) => {
   searchTerm = e.target.value;
+  visibleCount = PAGE_SIZE;
   renderBikes();
 });
+
+if (priceFilter) {
+  priceFilter.addEventListener("change", (e) => {
+    activePriceRange = e.target.value;
+    visibleCount = PAGE_SIZE;
+    renderBikes();
+  });
+}
+
+if (sortSelect) {
+  sortSelect.addEventListener("change", (e) => {
+    activeSort = e.target.value;
+    visibleCount = PAGE_SIZE;
+    renderBikes();
+  });
+}
+
+if (loadMoreBtn) {
+  loadMoreBtn.addEventListener("click", () => {
+    visibleCount += PAGE_SIZE;
+    renderBikes();
+  });
+}
 
 // القائمة على الموبايل
 menuToggle.addEventListener("click", () => {
@@ -376,7 +2498,7 @@ scrollTopBtn.addEventListener("click", () => {
 window.addEventListener("scroll", updateScrollUI, { passive: true });
 updateScrollUI();
 
-// ظهور تدريجي ناعم للعناصر عند النزول
+// ظهور تدريجي ناعم للعناصر
 const revealElements = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
@@ -395,5 +2517,4 @@ if ("IntersectionObserver" in window) {
   revealElements.forEach((el) => el.classList.add("in-view"));
 }
 
-// تشغيل العرض الأولي
 renderBikes();
