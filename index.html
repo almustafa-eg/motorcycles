@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="معرض المصطفى للموتوسيكلات الفاخرة في 6 أكتوبر، الجيزة، مصر. تصفّح أحدث الموديلات الرياضية والكروزر والأدفنشر مع المواصفات والأسعار بالجنيه المصري." />
+  <meta name="theme-color" content="#0D0D0D" />
+  <title>المصطفى للموتوسيكلات | أيقونة السرعة والفخامة</title>
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="assets/favicon-192.png" />
+
+  <!-- Arabic Fonts: Aref Ruqaa (خط الرقعة للعناوين) & Tajawal (للنصوص والمواصفات) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- الهيدر العائم (Navbar) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="المصطفى للموتوسيكلات - الرئيسية">
+        <img src="assets/logo-header-dark.png" alt="لوجو المصطفى للموتوسيكلات" class="brand-logo" />
+        <span class="brand-text">المصطفى</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#hero" class="nav-link active">الرئيسية</a>
+        <a href="#motorcycles" class="nav-link">الموتوسيكلات</a>
+        <a href="#features" class="nav-link">لماذا المصطفى؟</a>
+        <a href="#contact" class="nav-link">تواصل معنا</a>
+        <a href="https://wa.me/201060491800?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%81%D9%89%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%8A%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9"
+           target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav-cta">
+          تواصل واتساب
+        </a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- الواجهة الرئيسية (Hero Section) -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="images/hero-panigale-v4s.jpg" alt="دراجة نارية فاخرة دوكاتي بانيغالي V4 S" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <span class="hero-eyebrow">معرض المصطفى &bull; 6 أكتوبر، الجيزة، مصر</span>
+          <h1 class="hero-title">أيقونة السرعة والفخامة</h1>
+          <p class="hero-subtitle">
+            نخبة من أقوى الدراجات النارية العالمية بمواصفات دقيقة وحالة استثنائية،
+            تجمع بين هيبة الأداء الإيطالي والألماني والياباني في مكان واحد.
+          </p>
+          <div class="hero-actions">
+            <a href="#motorcycles" class="btn btn-primary">
+              <span>تصفّح الموتوسيكلات</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            <button type="button" class="btn btn-outline" id="heroSpotlightBtn">
+              تفاصيل Ducati V4 S
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-metrics reveal" aria-label="أبرز مواصفات الإصدار الرئيسي">
+          <div class="metric-item">
+            <span class="metric-label">المحرك</span>
+            <strong class="metric-value">1103 <small>سي سي</small></strong>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">القوة</span>
+            <strong class="metric-value">216 <small>حصان</small></strong>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">السرعة</span>
+            <strong class="metric-value">300+ <small>كم/س</small></strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- قسم عرض الموتوسيكلات -->
+    <section class="section showcase" id="motorcycles">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">الإصدارات المختارة</span>
+            <h2 class="section-title">تشكيلة المعرض</h2>
+          </div>
+          <p class="section-desc">
+            اختر الفئة أو ابحث باسم الموديل لاستعراض المواصفات الكاملة. الأسعار الموضحة بالجنيه المصري استرشادية وقابلة للتأكيد عبر واتساب حسب حالة التوافر.
+          </p>
+        </div>
+
+        <!-- شريط الفلترة والبحث -->
+        <div class="controls-bar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="تصفية حسب الفئة">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">الكل</button>
+            <button type="button" class="filter-btn" data-filter="sport" role="tab" aria-selected="false">سبورت</button>
+            <button type="button" class="filter-btn" data-filter="naked" role="tab" aria-selected="false">نيكد</button>
+            <button type="button" class="filter-btn" data-filter="cruiser" role="tab" aria-selected="false">كروزر</button>
+            <button type="button" class="filter-btn" data-filter="adventure" role="tab" aria-selected="false">أدفنشر</button>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="searchInput" class="search-input" placeholder="ابحث باسم الموديل أو الشركة..." aria-label="ابحث عن موتوسيكل" />
+          </div>
+        </div>
+
+        <!-- شبكة البطاقات (تُبنى ديناميكياً من script.js) -->
+        <div class="bikes-grid" id="bikesGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>لا توجد دراجات مطابقة لبحثك حالياً. جرّب كلمة أخرى أو اختر «الكل».</p>
+      </div>
+    </section>
+
+    <!-- قسم مميزات المعرض -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-tag">معايير الثقة</span>
+          <h2 class="section-title">لماذا المصطفى؟</h2>
+          <p class="section-desc">نهتم بأدق التفاصيل قبل وبعد التسليم لضمان تجربة اقتناء تليق بك.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="feature-title">فحص فني شامل</h3>
+            <p class="feature-text">مراجعة دقيقة للمحرك، الشاسيه، الفرامل، والإلكترونيات قبل عرض أي دراجة داخل الصالة.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3 class="feature-title">رد سريع عبر واتساب</h3>
+            <p class="feature-text">تواصل مباشر لحجز معاينة في 6 أكتوبر أو الاستفسار عن توافر أي موديل وسعره الحالي.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+            </div>
+            <h3 class="feature-title">شفافية كاملة</h3>
+            <p class="feature-text">عرض المواصفات الحقيقية من الشركات المصنّعة بوضوح بدون مبالغة أو تفاصيل مخفية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم التواصل والموقع -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="section-tag">زورنا أو تواصل مباشرة</span>
+            <h2 class="section-title">تواصل مع معرض المصطفى</h2>
+            <p class="contact-desc">
+              يسعدنا استقبالك للمعاينة المباشرة وتقديم الاستشارة المناسبة لاختيار الدراجة الأنسب لطريقة قيادتك.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">رقم الهاتف / واتساب</span>
+                  <a href="tel:01060491800" class="contact-value" dir="ltr">01060491800</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">العنوان</span>
+                  <span class="contact-value">6 أكتوبر، الجيزة، مصر</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-actions">
+              <a href="https://wa.me/201060491800?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%81%D9%89%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D9%84%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9"
+                 target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                راسلنا على واتساب
+              </a>
+              <a href="tel:01060491800" class="btn btn-outline">اتصال مباشر</a>
+            </div>
+          </div>
+
+          <div class="contact-visual">
+            <img src="assets/avatar-social.png" alt="شعار معرض المصطفى الرسمي" class="contact-avatar" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-header-dark.png" alt="لوجو المصطفى" class="footer-logo" />
+        <p>معرض المصطفى للموتوسيكلات الفاخرة &mdash; 6 أكتوبر، الجيزة، مصر.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#hero">الرئيسية</a>
+        <a href="#motorcycles">الموتوسيكلات</a>
+        <a href="#features">لماذا المصطفى؟</a>
+        <a href="#contact">تواصل معنا</a>
+      </div>
+
+      <div class="footer-meta">
+        <a href="tel:01060491800" dir="ltr">01060491800</a>
+        <span>&copy; <span id="currentYear">2026</span> معرض المصطفى للموتوسيكلات. جميع الحقوق محفوظة.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- الأزرار العائمة: نزول لقسم الموتوسيكلات + رجوع لأعلى الصفحة -->
+  <button type="button" class="fab fab-down" id="scrollDownBtn" aria-label="النزول إلى قسم الموتوسيكلات" title="استكشف الموتوسيكلات">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 5v14M5 12l7 7 7-7" />
+    </svg>
+  </button>
+
+  <button type="button" class="fab fab-top" id="scrollTopBtn" aria-label="الرجوع إلى أعلى الصفحة" title="أعلى الصفحة">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- نافذة تفاصيل الموتوسيكل (Modal) -->
+  <div class="modal-backdrop" id="bikeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="إغلاق النافذة">&times;</button>
+      <div class="modal-body" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
